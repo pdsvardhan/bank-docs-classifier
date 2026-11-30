@@ -23,6 +23,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+strong = ["rapidocr>=3.10", "onnxruntime>=1.20"]    # the slower, stronger OCR reader; the run skips it if absent
 
 [tool.setuptools.packages.find]
 where = ["src"]
