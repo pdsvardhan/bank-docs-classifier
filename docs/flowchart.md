@@ -25,7 +25,7 @@ flowchart TD
     Q2{"Is it a recognised<br/>Aadhaar, licence<br/>or passport?"}
     F2["Identity-or-<br/>address rule<br/>(free): file name,<br/>then folder, then<br/>side shown, then<br/>usual role"]
     A2(["Label accepted:<br/>identity proof or<br/>address proof"])
-    DIAL["Budget dial: at<br/>every 2% of the<br/>run, the forecast<br/>bill moves it one<br/>level"]
+    DIAL["Budget dial: at<br/>every 2% of the<br/>run, the forecast<br/>bill can move it<br/>one level"]
     Q3{"Money check: is<br/>there money for a<br/>paid second look?"}
     X3["To a person: spend<br/>cap"]
     X4["To a person:<br/>budget"]
@@ -33,10 +33,10 @@ flowchart TD
     F1["Judge each<br/>attachment (Rs.<br/>0.001 and up); the<br/>most critical type<br/>names the file"]
     A3(["Label accepted"])
     X6["To a person:<br/>several parts"]
-    F3["Read page one<br/>again (Rs. 0.005<br/>and up): sharper,<br/>the other way up,<br/>then the stronger<br/>reader"]
+    F3["Read page one<br/>again, sharper and<br/>the other way up<br/>(Rs. 0.013), then<br/>by the stronger<br/>reader (Rs. 0.021)"]
     F4["Read the next two<br/>pages (up to Rs.<br/>0.01)"]
     BACK(("Back to Stage 2<br/>with the new text"))
-    S4["Stage 4 · LLM<br/>(about Rs. 0.015)<br/>on trimmed text,<br/>long numbers<br/>blanked"]
+    S4["Stage 4 · LLM<br/>(about Rs. 0.016)<br/>on trimmed text,<br/>long numbers<br/>blanked"]
     Q4{"Does a cheap check<br/>name the same<br/>type?"}
     A4(["Label accepted"])
     X5["To a person:<br/>unsure"]
@@ -132,7 +132,7 @@ At every 2% of the run the forecast bill is compared with the money the run may 
 | 3 | up to 1.25 | 95% / 98% | 300 | No deeper LLM call |
 | 4 | above | 95% / 98% | 300 | Only files with a hint of a critical type may use the LLM |
 
-15% of the money is held back until the last fifth of the files. When the money left covers only a first look for each file left, unsure files go to a person with reason "budget", so the cap is never passed.
+15% of the money is held back until the last fifth of the files. When the money left covers only a first look for each file left, unsure files go to a person with reason "budget", so the cap is never passed. The LLM text column is each level's own limit; the text actually sent is the smaller of that and the pilot's LLM text limit, which was 300 tokens in these runs.
 
 ### The dial in four runs
 

@@ -58,7 +58,7 @@ python -m docsort.cli run --set stream --split dev                 # the full pi
 python -m docsort.cli run --set stress --split dev                 # after the stream: it uses the stream's pilot
 python -m docsort.cli run --set stream --split dev --pipeline cheap --out reports/cheap    # cheap checks only
 python -m docsort.cli run --set stream --split dev --budget-per-file 0.008 --out reports/squeezed   # a tighter bill
-python -m docsort.cli factsheet --report reports/stream/sealed/report.json --stress reports/stress/dev/report.json
+python -m docsort.cli factsheet --report reports/retimed/stream/sealed/report.json --stress reports/stress/dev/report.json
 python -m docsort.cli llm-bakeoff --models gemma3:4b qwen3:4b llama3.2:3b   # choosing the stand-in LLM
 python -m pytest -q -m "not slow"                                  # the quick tests; drop -m for all
 ```
@@ -66,6 +66,7 @@ python -m pytest -q -m "not slow"                                  # the quick t
 - Run the stream before the stress set. The stress set is judged with the pilot the stream made.
 - Each run writes `report.md`, `report.json` and `results.csv` (one row per file: outcome, label, reason, how it was decided, second looks, cost) under `reports/<set>/<split>/`.
 - OCR readings and LLM answers are saved, so a second run replays them and bills the same.
+- The second sealed run: the stronger reader's 628 saved sealed readings were moved aside, `warm-ocr --set stream --split sealed --second-looks --workers 6` read them again with nothing else running, and `run --set stream --split sealed --out reports/retimed` made the report.
 - `--split sealed` builds and runs the sealed test data. It was run at the end, and once more into `reports/retimed` after the stronger reader was timed again.
 
 ## Where the test documents come from
