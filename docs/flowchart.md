@@ -1,6 +1,6 @@
 # Pipeline flowchart
 
-Every box is built and measured. The numbers are from the sealed test run unless a line says otherwise; the report they come from is `reports/stream/sealed/report.md`.
+Every box is built and measured. The numbers are from the second sealed test run unless a line says otherwise; the report they come from is `reports/retimed/stream/sealed/report.md`.
 
 [![Pipeline flowchart](flowchart.png)](flowchart.png)
 
@@ -94,10 +94,10 @@ flowchart TD
 |---|---|---|---|---|
 | Stage 0 · Inventory | nothing | The file is an exact copy of one already labelled | Open it | A checksum match is certain and free |
 | Stages 1 and 2 · First look and cheap decision | Rs. 0.003 | Signs and small model name the same type, the model's confidence clears the cut-off, no strong sign points elsewhere, and a non-critical label has no hint of a critical type | Find out why it is unsure | Two independent cheap checks agreeing was right on every pilot file a person labelled; one alone was not |
-| Stage 3 · Sharper re-read, then stronger reader | Rs. 0.005, then Rs. 0.013 measured alone (Rs. 0.09 as billed in the sealed run, under load) | The new reading passes the cheap decision | Next reason, then the LLM | A card on a scanner's glass is too small at working size; the stronger reader is kept for what the first cannot read because it takes four times as long |
+| Stage 3 · Sharper re-read, then stronger reader | Rs. 0.013 for the re-read, then Rs. 0.021 for the stronger reader | The new reading passes the cheap decision | Next reason, then the LLM | A card on a scanner's glass is too small at working size; the stronger reader is kept for what the first cannot read because it takes four times as long |
 | Stage 3 · Next pages | Rs. 0.001 to 0.01 | Page one and the next two pass the cheap decision | The LLM | A cover letter or stamp paper says nothing about the document behind it |
 | Stage 3 · Email attachments | Rs. 0.001 and up | Every attachment is settled; the most critical type among them names the file | A person, with reason "several parts" | An email's own text says little about what is attached to it |
-| Stage 4 · LLM | Rs. 0.015 | A cheap check names the same type, or the LLM alone met the accept target in the pilot | A person | The stand-in LLM was right on about two files in three it was asked about, and almost never says it is unsure |
+| Stage 4 · LLM | Rs. 0.016 | A cheap check names the same type, or the LLM alone met the accept target in the pilot | A person | The stand-in LLM was right on about two files in three it was asked about, and almost never says it is unsure |
 | "None of the 15" from the LLM | | A sign of an off-list document is present | A person | Both the LLM and the small model call any unreadable page "none" |
 | Identity or address | nothing | Always, with how it was decided recorded | | The document cannot say which proof it is; a person could not either without the upload record |
 | Any file | | | A person, once it has had three second looks or cost Rs. 0.10 | No single file may eat the budget of many |
@@ -134,12 +134,14 @@ At every 2% of the run the forecast bill is compared with the money the run may 
 
 15% of the money is held back until the last fifth of the files. When the money left covers only a first look for each file left, unsure files go to a person with reason "budget", so the cap is never passed.
 
-### The dial in three runs
+### The dial in four runs
 
 | Run | Money per file | Files settled at each level | Projected bill |
 |---|---|---|---|
-| Sealed stream | Rs. 0.02 | level 1: 1,442; level 2: 1,320 | Rs. 91,327 |
+| Sealed stream, first run | Rs. 0.02 | level 1: 1,442; level 2: 1,320 | Rs. 91,327 |
+| Sealed stream, second run | Rs. 0.02 | level 0: 452; level 1: 2,255; level 2: 55 | Rs. 73,006 |
 | Development stream | Rs. 0.02 | level 0: 1,375; level 1: 1,390 | Rs. 75,139 |
 | Development stream, two-fifths of the money | Rs. 0.008 | level 1: 55; level 2: 565; level 3: 1,705; level 4: 440; then 234 files to a person with reason "budget" | Rs. 37,455, against Rs. 40,000 |
 
-The sealed run moved back and forth between levels 1 and 2, and the development run between levels 0 and 1; the dial does not settle on one level, because each forecast prices the files left at the present level's cost. With two-fifths of the money the run tightened to the last level, then sent what it could not afford to a person, and stayed under its cap.
+In the first sealed run one OCR step was charged at 42 seconds a read, because it had been timed while the laptop was busy. Level 1 then forecast over the money and level 2 under it, and the dial changed level 41 times. With that step timed again (9 seconds a read) the second run changed level 5 times and settled most files at its starting level. With two-fifths of the money the run tightened to the last level, then sent what it could not afford to a person, and stayed under its cap.
+

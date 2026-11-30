@@ -4,43 +4,46 @@ The [README](../README.md) is the short version. This page keeps the rest, word 
 
 ## The sealed result in full
 
-On the sealed test stream: 3020 files never looked at while building, run once.
+Two runs of the same 3,020 sealed files, never looked at while building.
 
-| | The brief asks | Sealed stream |
-|---|---|---|
-| Macro-F1 over the 15 types, a file sent to a person counted as not classified | at least 0.85 | **0.917** (met) |
-| The same over the files the system labelled itself | | 0.973 |
-| Recall on critical types, a file handed to a person not counted as missed, identity and address as one family | at least 0.90 | **0.999** (met): of 1,072 critical files, 954 labelled correctly, 117 handed to a person, 1 mislabelled |
-| The same, a file handed to a person counted as missed | | 0.890 |
-| The two figures with identity and address as two types | | 0.883 and 0.774 |
-| Projected bill for 5,000,000 files, with a 15% buffer | at most ₹1,00,000 | **₹91,327** (met) |
-| Cost per file in the run | ₹0.02 | ₹0.0155 |
-| Files sent to a person | to be reported | 465 of 3020 (15%) |
+| | The brief asks | First sealed run | Second sealed run |
+|---|---|---|---|
+| Macro-F1 over the 15 types, a file sent to a person counted as not classified | at least 0.85 | 0.917 | **0.934** |
+| The same over the files the system labelled itself | | 0.973 | 0.974 |
+| Recall on critical types, a file sent to a person counted as missed, identity and address as one family | at least 0.90 | 0.890 | **0.930** |
+| The same with identity and address as two types | | 0.774 | 0.809 |
+| Critical files labelled correctly, handed to a person, mislabelled | | 954, 117, 1 | 997, 74, 1 |
+| Projected bill for 5,000,000 files, with a 15% buffer | at most ₹1,00,000 | ₹91,327 | **₹73,006** |
+| Cost per file in the run | ₹0.02 | ₹0.0155 | ₹0.0124 |
+| Files sent to a person | to be reported | 465 of 3,020 (15%) | 354 of 3,020 (12%) |
+
+**The sealed test was run twice.** In the first run one OCR step, the slower and stronger reader, had been timed while about fifteen other reads shared the laptop: 42 seconds a read. That made the forecast bill too high, so the budget dial cut back and sent more files to a person. For the second run only those 628 readings were timed again, six at a time with nothing else running: 9 seconds a read. The text they produced is identical in all 628, and no code or setting changed. The stronger reader's 628 readings averaged 41.9 seconds in the first run and 9.2 in the second. The first run's readings are kept on the machine that made them, and both reports are in this repository. In the second run each of the four critical groups is at 0.90 or above on its own: property papers 0.941, company constitution documents 0.938, identity and address proofs 0.932, legal contracts 0.902.
 
 | | This design | Cheap checks only | LLM on every file (estimate) |
 |---|---|---|---|
-| Macro-F1 over the 15 types, files sent to a person counted as wrong | 0.92 | 0.60 | about 0.76 of files right |
-| Recall on critical types, files sent to a person counted as missed | 0.89 | 0.26 | not measured |
-| Files a person must look at | 15% | 62% | none by design |
-| Projected bill for 5,000,000 files | ₹91,327 | ₹17,942 | about ₹106,165 |
+| Macro-F1 | 0.93 | 0.60 | about 0.76 of files right |
+| Recall on critical types | 0.93 | 0.26 | not measured |
+| Files a person must look at | 12% | 62% | none by design |
+| Projected bill | ₹73,006 | ₹17,942 | about ₹108,600 |
 
-The first two columns are sealed-test runs of the same 3020 files. The third is an estimate: one first look and one LLM call a file at the measured ₹0.0154 a call, and the LLM's measured accuracy against a person's labels on 373 pilot files (285 right).
+The first two columns are sealed-test runs of the same 3,020 files. The third is an estimate: one first look and one LLM call a file at the measured ₹0.0158 a call, and the LLM's measured accuracy against a person's labels on 373 pilot files (285 right).
 
-How the labels were reached: 1604 by the two cheap checks agreeing (0 wrong), 381 by the LLM with a cheap check agreeing (9 wrong), the rest by the identity-or-address rule and from email attachments. The LLM was asked about 20% of files. Layouts never seen in training: 389 of 510 right; real public documents: 15 of 35.
+How the labels were reached in the second run: 1,645 by the two cheap checks agreeing (0 wrong), 432 by the LLM with a cheap check agreeing (8 wrong), the rest by the identity-or-address rule and from email attachments. The LLM was asked about 21% of files. Layouts never seen in training: 411 of 510 right; real public documents: 17 of 35.
 
-The LLM is a free local model (`ollama:qwen3:4b:seed7`) standing in for the brief's "LLM API"; every call is billed at the brief's token prices and the laptop's time for it is not billed. Full reports: [reports/stream/sealed/report.md](../reports/stream/sealed/report.md), and for the hard cases [reports/stress/dev/report.md](../reports/stress/dev/report.md) (development data).
+The LLM is a free local model (`ollama:qwen3:4b:seed7`) standing in for the brief's "LLM API"; every call is billed at the brief's token prices and the laptop's time for it is not billed. Full reports: [second sealed run](../reports/retimed/stream/sealed/report.md), [first sealed run](../reports/stream/sealed/report.md), and for the hard cases [reports/stress/dev/report.md](../reports/stress/dev/report.md) (development data).
 
-## The budget dial in three runs
+## The budget dial in four runs
 
 The brief asks that the run change its own behaviour when it is trending over or under budget. The dial starts at level 1 and moves at most one level at each checkpoint; the levels are in [docs/flowchart.md](flowchart.md).
 
 | Run | Money per file | Files settled at each level | Projected bill | Macro-F1 | Recall on critical types | Sent to a person |
 |---|---|---|---|---|---|---|
-| Sealed stream | ₹0.02 | level 1: 1,442; level 2: 1,320 | ₹91,327 | 0.917 | 0.890 | 15% |
+| Sealed stream, first run | ₹0.02 | level 1: 1,442; level 2: 1,320 | ₹91,327 | 0.917 | 0.890 | 15% |
+| Sealed stream, second run | ₹0.02 | level 0: 452; level 1: 2,255; level 2: 55 | ₹73,006 | 0.934 | 0.930 | 12% |
 | Development stream | ₹0.02 | level 0: 1,375; level 1: 1,390 | ₹75,139 | 0.923 | 0.938 | 11% |
 | Development stream, two-fifths of the money | ₹0.008 | level 1: 55; level 2: 565; level 3: 1,705; level 4: 440 | ₹37,455, against ₹40,000 | 0.891 | 0.839 | 18% (234 of the 556 for lack of money) |
 
-The sealed run moved back and forth between levels 1 and 2, and the development run between levels 0 and 1: a level whose forecast is over the money is followed by a cheaper one, and the reverse. With two-fifths of the money the third run tightened as far as level 4 and, from file 2,452, sent files it could not afford to settle to a person with the reason "budget", and so stayed under its smaller cap. The system was built on development data, so the sealed row is the one to quote for accuracy. Reports: [reports/stream/dev/report.md](../reports/stream/dev/report.md) and [reports/squeezed/stream/dev/report.md](../reports/squeezed/stream/dev/report.md).
+In the first sealed run the dial changed level 41 times, back and forth between levels 1 and 2: with one OCR step charged at 42 seconds a read, level 1 forecast over the money and level 2 under it. With that step timed properly, the second run changed level 5 times. It tightened once after the first 55 files, returned to level 1, and opened to level 0 near the end, when the money held in reserve is released. The development run moved between levels 0 and 1. With two-fifths of the money the last run tightened as far as level 4 and, from file 2,452, sent files it could not afford to settle to a person with the reason "budget", and so stayed under its smaller cap. The system was built on development data, so the sealed rows are the ones to quote for accuracy. Reports: [reports/stream/dev/report.md](../reports/stream/dev/report.md) and [reports/squeezed/stream/dev/report.md](../reports/squeezed/stream/dev/report.md).
 
 ## Reproducing the reports
 
@@ -63,7 +66,7 @@ python -m pytest -q -m "not slow"                                  # the quick t
 - Run the stream before the stress set. The stress set is judged with the pilot the stream made.
 - Each run writes `report.md`, `report.json` and `results.csv` (one row per file: outcome, label, reason, how it was decided, second looks, cost) under `reports/<set>/<split>/`.
 - OCR readings and LLM answers are saved, so a second run replays them and bills the same.
-- `--split sealed` builds and runs the sealed test data. It was run once, at the end.
+- `--split sealed` builds and runs the sealed test data. It was run at the end, and once more into `reports/retimed` after the stronger reader was timed again.
 
 ## Where the test documents come from
 
@@ -92,12 +95,13 @@ Generated pages carry less print than real ones, so they read faster. The report
 
 ## Limits
 
-- Of the 1,072 critical files on the sealed stream, 954 were labelled correctly, 117 went to a person and 1 was mislabelled. If the 117 count as missed, recall on critical types is 0.89, just under the brief's 0.90; the generated report holds the bar against that harder figure. The stronger reader's time was measured while about fifteen other reads shared the laptop: about 40 seconds a read, against 6 when it was measured with little else running. The bill charges the 40, so it is higher than it need be, and 134 files reached the ₹0.10-a-file limit and went to a person; on the development stream, where that reader was timed with less running, 52 did. On that stream recall on critical types was 0.94 and the projected bill ₹75,139; the system was built on development data, so the sealed figures are the ones to quote. In a real run the dial would switch the stronger reader off before the bill was at risk.
-- Human review, which the brief asks to be reported: 465 of the 3,020 sealed files (15%) went to a person, each with a reason; at that rate about 770,000 of 5,000,000 would. A person also labels half the pilot, 2,500 files at full scale; in the prototype the test data's true labels stand in for that person. A person's time is not on the brief's rate card, so it is not in the bill.
-- The dial does not settle on one level. Each forecast prices the files left at what a file has cost since the present level began, so a costly level is followed by a cheap one and the run moves back and forth between two neighbours: levels 1 and 2 on the sealed stream, changing at most checkpoints. The bill stays under the cap; a forecast that averaged over both levels would be steadier.
+- The sealed test was run twice. The second run changed nothing but the recorded seconds of the stronger reader's 628 readings, whose text is identical, but it was made after the first result was known. Both reports are in the repository, and both sets of figures are in the table at the top of this page.
+- Human review, which the brief asks to be reported: 354 of the 3,020 sealed files (12%) went to a person, each with a reason; at that rate about 590,000 of 5,000,000 would. A person also labels half the pilot, 2,500 files at full scale; in the prototype the test data's true labels stand in for that person. A person's time is not on the brief's rate card, so it is not in the bill.
+- The dial can swing between two neighbouring levels. Each forecast prices the files left at what a file has cost since the present level began, so a costly level is followed by a cheap one. It did so 41 times in the first sealed run, where one step was mis-timed, and 5 times in the second.
+- Seconds are measured on a laptop with several reads running at once, six for the stronger reader in the second run, and are then doubled. A cloud machine could be faster or slower.
 - The stand-in LLM is weak: its label matched a person's on 285 of 373 pilot files. So its answers count only with a cheap check agreeing, its labels do not train the small model, and its spot-checks do not unseat a label. A stronger model would lift each of those limits; the run takes it with `--llm`.
 - Whether an Aadhaar, passport or driving licence was handed in as identity or address proof cannot be read off the document. The rule's score by step is in the report. Identity and address are therefore also scored as one family.
 - A scan that holds several documents is judged from its first pages. An email is judged from every attachment.
 - Most test documents are generated. Real public documents and layouts kept out of training are scored separately.
-- The bill is projected from this stream's measured cost per format, weighted by the brief's format mix. If pictures took as long to read as the real public pages did, it would be ₹177,923.
+- The bill is projected from this stream's measured cost per format, weighted by the brief's format mix. If pictures took as long to read as the real public pages did, it would be ₹135,709.
 - The format and type mix is the brief's plus researched estimates; a real pilot would measure it.

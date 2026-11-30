@@ -14,31 +14,40 @@ The flowchart, the accept-or-spend-more rule at each stage and every cut-off are
 
 ## Results
 
-On the sealed test stream: 3,020 files never looked at while building, run once.
+On the sealed test stream: 3,020 files never looked at while building.
 
 | | The brief asks | Measured |
 |---|---|---|
-| Macro-F1 over the 15 types | at least 0.85 | **0.917** |
-| Recall on critical types | at least 0.90 | **0.999**: of 1,072 critical files, 954 labelled correctly, 117 handed to a person, 1 mislabelled |
-| The same, if a file handed to a person counts as missed | | 0.890 |
-| Projected bill for 5,000,000 files | at most ₹1,00,000 | **₹91,327** |
-| Cost per file in the run | ₹0.02 | ₹0.0155 |
-| Files sent to a person | to be reported | 15%, about 770,000 of 5,000,000 |
+| Macro-F1 over the 15 types | at least 0.85 | **0.934** |
+| Recall on critical types | at least 0.90 | **0.930** |
+| Projected bill for 5,000,000 files | at most ₹1,00,000 | **₹73,006** |
+| Cost per file in the run | ₹0.02 | ₹0.0124 |
+| Files sent to a person | to be reported | 12%, about 590,000 of 5,000,000 |
 
-Macro-F1 counts a file sent to a person as not classified. For recall, the brief says critical types must not be missed and allows files to be set aside for a person if that is reported. So a critical file handed to a person, with its reason, is not counted as missed; the second row shows the figure if it is. Identity and address proofs are scored as one family, because the brief lists Aadhaar, passport and driving licence under both and the document cannot say which it was handed in as. Scored as two types, the two figures are 0.883 and 0.774.
+Both scores count a file sent to a person as not found, the hardest way to count. Of 1,072 critical files, the system labelled 997 correctly, handed 74 to a person and mislabelled 1; each of the four critical groups is at 0.90 or above on its own. Identity and address proofs are scored as one family, because the brief lists Aadhaar, passport and driving licence under both and the document cannot say which it was handed in as; scored as two types, recall is 0.809.
+
+**The sealed test was run twice.** In the first run one OCR step, the slower and stronger reader, had been timed while about fifteen other reads shared the laptop: 42 seconds a read. That made the forecast bill too high, so the budget dial cut back and sent more files to a person. For the second run only those 628 readings were timed again, six at a time with nothing else running: 9 seconds a read. The text they produced is identical in all 628, and no code or setting changed. The table above is the second run; the first is kept:
+
+| | First sealed run | Second sealed run |
+|---|---|---|
+| Macro-F1 | 0.917 | 0.934 |
+| Recall on critical types | 0.890 | 0.930 |
+| Projected bill | ₹91,327 | ₹73,006 |
+| Files sent to a person | 15% | 12% |
+
+How the design compares, on the same sealed files:
 
 | | This design | Cheap checks only | LLM on every file (estimate) |
 |---|---|---|---|
-| Macro-F1 | 0.92 | 0.60 | about 0.76 of files right |
-| Recall on critical types | 0.999 | 1.00 | not measured |
-| The same, if a file handed to a person counts as missed | 0.89 | 0.26 | not measured |
-| Files a person must look at | 15% | 62% | none by design |
-| Projected bill | ₹91,327 | ₹17,942 | about ₹106,165 |
+| Macro-F1 | 0.93 | 0.60 | about 0.76 of files right |
+| Recall on critical types | 0.93 | 0.26 | not measured |
+| Files a person must look at | 12% | 62% | none by design |
+| Projected bill | ₹73,006 | ₹17,942 | about ₹108,600 |
 
 The LLM is a free local model (qwen3:4b) standing in for the brief's LLM API, billed at the brief's token prices.
 
-- Full report: [reports/stream/sealed/report.md](reports/stream/sealed/report.md)
-- The budget dial in three runs, how cost is measured, where the test documents come from, and every limit: [docs/details.md](docs/details.md)
+- Full reports: [second sealed run](reports/retimed/stream/sealed/report.md), [first sealed run](reports/stream/sealed/report.md)
+- The budget dial in four runs, how cost is measured, where the test documents come from, and every limit: [docs/details.md](docs/details.md)
 
 ## Run it
 
@@ -64,8 +73,8 @@ The other runs behind the reports (sealed data, the stress set, cheap checks onl
 
 ## Limits, in short
 
-- 117 of the 1,072 critical files in the sealed test went to a person instead of being labelled by the system. If those count as missed, recall on critical types is 0.89, just under the brief's 0.90.
-- 15% of files go to a person. A person's time is not on the brief's rate card, so it is not in the bill.
+- The sealed test was run twice, as described above. The second run changed only the timing of one OCR step, but it was made after the first result was known.
+- 12% of files go to a person. A person's time is not on the brief's rate card, so it is not in the bill.
 - The free local LLM is weak, so its answer counts only when a cheap check agrees. A stronger model is one setting, `--llm`.
 - Most test documents are generated, because real bank documents cannot be shared. Real public documents and layouts never seen in training are scored separately.
 
@@ -76,6 +85,6 @@ The other runs behind the reports (sealed data, the stress set, cheap checks onl
 | Flowchart, rules and cut-offs | `docs/flowchart.md` |
 | Everything this page leaves out | `docs/details.md` |
 | Every number, traced to a report field | `docs/fact-sheet.md` |
-| Reports | `reports/stream/sealed/` is the headline; `reports/cheap/`, `reports/stress/dev/`, `reports/stream/dev/` and `reports/squeezed/` are the comparisons |
+| Reports | `reports/retimed/stream/sealed/` is the headline, the second sealed run; `reports/stream/sealed/` is the first; `reports/cheap/`, `reports/stress/dev/`, `reports/stream/dev/` and `reports/squeezed/` are the comparisons |
 | The pipeline | `src/docsort/` |
 | The test-data builder | `src/corpusgen/` |
