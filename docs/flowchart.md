@@ -2,35 +2,42 @@
 
 Every box is built and measured. The numbers are from the sealed test run unless a line says otherwise; the report they come from is `reports/stream/sealed/report.md`.
 
-```mermaid
+[![Pipeline flowchart](flowchart.png)](flowchart.png)
+
+Click the picture to see it full size. How to read it: blue is a stage a file passes through, green is a label the system gives, orange is a file handed to a person with the reason, grey is what steers the run, and the yellow circle sends a file back to Stage 2 with its new text. Two details the chart leaves out: an email with several attachments is always judged attachment by attachment, even when its own text looked settled; and an ID proof named by the LLM still goes through the identity-or-address rule.
+
+<details>
+<summary>The chart's source (Mermaid code; the picture above is drawn from it)</summary>
+
+```text
 flowchart TD
-    S0["Stage 0 · Inventory<br/>List every file: name,<br/>size, checksum (free)"]
-    Q0{"Under 1 KB, or an exact<br/>copy of a file already<br/>labelled?"}
-    X0["To a person:<br/>empty file"]
-    C0["Label copied from the<br/>first copy, free (an ID's<br/>copy gets its own role)"]
-    S1["Stage 1 · First look<br/>(about Rs. 0.003)<br/>Open the file once. Typed<br/>text is read directly; a<br/>picture has page one<br/>read by OCR"]
-    Q1{"Did the file<br/>open?"}
-    X1["To a person: locked,<br/>damaged or unsupported"]
-    PILOT["Pilot: a sample treated<br/>thoroughly, half of it<br/>labelled by a person"]
-    S2{"Stage 2 · Cheap decision<br/>Do signs and small model<br/>name the same type, with<br/>confidence over the<br/>cut-off and no hint of<br/>a critical type?"}
-    A1(["Label accepted:<br/>one of the 15,<br/>or none of the 15"])
-    SPOT["Spot-check: a share of<br/>all accepted labels gets<br/>a thorough second look"]
+    S0["Stage 0 ·<br/>Inventory<br/>List every file:<br/>name, size,<br/>checksum (free)"]
+    Q0{"Under 1 KB, or an<br/>exact copy of a<br/>file already<br/>labelled?"}
+    X0["To a person: empty<br/>file"]
+    C0["Label copied from<br/>the first copy,<br/>free (an ID's copy<br/>gets its own role)"]
+    S1["Stage 1 · First<br/>look<br/>(about Rs. 0.003)<br/>Open the file<br/>once. Typed text<br/>is read directly;<br/>a picture has page<br/>one read by OCR"]
+    Q1{"Did the file open?"}
+    X1["To a person:<br/>locked, damaged or<br/>unsupported"]
+    PILOT["Pilot: a sample<br/>treated<br/>thoroughly, half<br/>of it labelled by<br/>a person"]
+    S2{"Stage 2 · Cheap<br/>decision<br/>Do signs and small<br/>model name the<br/>same type, with<br/>confidence over<br/>the cut-off and no<br/>hint of a critical<br/>type?"}
+    A1(["Label accepted:<br/>one of the 15, or<br/>none of the 15"])
+    SPOT["Spot-check: a<br/>share of all<br/>accepted labels<br/>gets a thorough<br/>second look"]
     Q2{"Is it a recognised<br/>Aadhaar, licence<br/>or passport?"}
-    F2["Identity-or-address rule<br/>(free): file name, then<br/>folder, then side shown,<br/>then usual role"]
+    F2["Identity-or-<br/>address rule<br/>(free): file name,<br/>then folder, then<br/>side shown, then<br/>usual role"]
     A2(["Label accepted:<br/>identity proof or<br/>address proof"])
-    DIAL["Budget dial: at every 2%<br/>of the run, the forecast<br/>bill moves it one level"]
-    Q3{"Money check<br/>Is there money for a<br/>paid second look?"}
-    X3["To a person:<br/>spend cap"]
+    DIAL["Budget dial: at<br/>every 2% of the<br/>run, the forecast<br/>bill moves it one<br/>level"]
+    Q3{"Money check: is<br/>there money for a<br/>paid second look?"}
+    X3["To a person: spend<br/>cap"]
     X4["To a person:<br/>budget"]
-    S3{"Stage 3 · Why is it<br/>unsure? The first<br/>reason that applies"}
-    F1["Judge each attachment<br/>(Rs. 0.001 and up); the<br/>most critical type<br/>names the file"]
+    S3{"Stage 3 · Why<br/>unsure?<br/>The first reason<br/>that applies"}
+    F1["Judge each<br/>attachment (Rs.<br/>0.001 and up); the<br/>most critical type<br/>names the file"]
     A3(["Label accepted"])
     X6["To a person:<br/>several parts"]
-    F3["Read page one again<br/>(Rs. 0.005 and up):<br/>sharper, the other way<br/>up, then the stronger<br/>reader"]
-    F4["Read the next two<br/>pages (up to Rs. 0.01)"]
+    F3["Read page one<br/>again (Rs. 0.005<br/>and up): sharper,<br/>the other way up,<br/>then the stronger<br/>reader"]
+    F4["Read the next two<br/>pages (up to Rs.<br/>0.01)"]
     BACK(("Back to Stage 2<br/>with the new text"))
-    S4["Stage 4 · LLM<br/>(about Rs. 0.015)<br/>on trimmed text, long<br/>numbers blanked"]
-    Q4{"Does a cheap check<br/>name the same type?"}
+    S4["Stage 4 · LLM<br/>(about Rs. 0.015)<br/>on trimmed text,<br/>long numbers<br/>blanked"]
+    Q4{"Does a cheap check<br/>name the same<br/>type?"}
     A4(["Label accepted"])
     X5["To a person:<br/>unsure"]
     F5["One deeper call,<br/>with more text"]
@@ -42,20 +49,20 @@ flowchart TD
     S1 --> Q1
     Q1 -- "no" --> X1
     Q1 -- "yes" --> S2
-    PILOT -. "trains the small model,<br/>computes every cut-off" .-> S2
+    PILOT -. "trains the small<br/>model, computes<br/>every cut-off" .-> S2
     S2 -- "yes: accept" --> A1
     A1 -. "sampled" .-> SPOT
     S2 -- "no: spend more" --> Q2
     Q2 -- "yes" --> F2
     F2 --> A2
     Q2 -- "no" --> Q3
-    DIAL -. "sets the accept target and<br/>which second looks are on" .-> Q3
-    Q3 -- "no: this file has had 3<br/>second looks or Rs. 0.10" --> X3
-    Q3 -- "no: the run is short<br/>of money (budget dial)" --> X4
+    DIAL -. "sets the accept<br/>target and which<br/>second looks are<br/>on" .-> Q3
+    Q3 -- "no: this file has<br/>had 3 second looks<br/>or Rs. 0.10" --> X3
+    Q3 -- "no: the run is<br/>short of money<br/>(budget dial)" --> X4
     Q3 -- "yes" --> S3
     S3 -- "email with several<br/>attachments" --> F1
-    S3 -- "picture with<br/>no clear sign" --> F3
-    S3 -- "page one is<br/>a wrapper" --> F4
+    S3 -- "picture with no<br/>clear sign" --> F3
+    S3 -- "page one is a<br/>wrapper" --> F4
     S3 -- "anything else" --> S4
     F1 -- "every one settled" --> A3
     F1 -- "one not settled" --> X6
@@ -79,9 +86,7 @@ flowchart TD
     class BACK back
 ```
 
-The same chart as a picture: [flowchart.png](flowchart.png).
-
-How to read it: blue is a stage a file passes through, green is a label the system gives, orange is a file handed to a person with the reason, grey is what steers the run, and the yellow circle sends a file back to Stage 2 with its new text. Two details the chart leaves out: an email with several attachments is always judged attachment by attachment, even when its own text looked settled; and an ID proof named by the LLM still goes through the identity-or-address rule.
+</details>
 
 ## At each stage: accept, or spend more?
 
