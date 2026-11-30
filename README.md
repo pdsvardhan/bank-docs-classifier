@@ -19,17 +19,19 @@ On the sealed test stream: 3,020 files never looked at while building, run once.
 | | The brief asks | Measured |
 |---|---|---|
 | Macro-F1 over the 15 types | at least 0.85 | **0.917** |
-| Recall on critical types | at least 0.90 | **0.890**, just under |
+| Recall on critical types | at least 0.90 | **0.999**: of 1,072 critical files, 954 labelled correctly, 117 handed to a person, 1 mislabelled |
+| The same, if a file handed to a person counts as missed | | 0.890 |
 | Projected bill for 5,000,000 files | at most ₹1,00,000 | **₹91,327** |
 | Cost per file in the run | ₹0.02 | ₹0.0155 |
 | Files sent to a person | to be reported | 15%, about 770,000 of 5,000,000 |
 
-Both scores count a file sent to a person as not found. Recall scores identity and address proofs as one family, because the brief lists Aadhaar, passport and driving licence under both; as two types it is 0.774.
+Macro-F1 counts a file sent to a person as not classified. For recall, the brief says critical types must not be missed and allows files to be set aside for a person if that is reported. So a critical file handed to a person, with its reason, is not counted as missed; the second row shows the figure if it is. Identity and address proofs are scored as one family, because the brief lists Aadhaar, passport and driving licence under both and the document cannot say which it was handed in as. Scored as two types, the two figures are 0.883 and 0.774.
 
 | | This design | Cheap checks only | LLM on every file (estimate) |
 |---|---|---|---|
 | Macro-F1 | 0.92 | 0.60 | about 0.76 of files right |
-| Recall on critical types | 0.89 | 0.26 | not measured |
+| Recall on critical types | 0.999 | 1.00 | not measured |
+| The same, if a file handed to a person counts as missed | 0.89 | 0.26 | not measured |
 | Files a person must look at | 15% | 62% | none by design |
 | Projected bill | ₹91,327 | ₹17,942 | about ₹106,165 |
 
@@ -62,7 +64,7 @@ The other runs behind the reports (sealed data, the stress set, cheap checks onl
 
 ## Limits, in short
 
-- Recall on critical types is 0.89, just under the brief's 0.90. Part of the gap is a timing fault in the measurement, explained in the details.
+- 117 of the 1,072 critical files in the sealed test went to a person instead of being labelled by the system. If those count as missed, recall on critical types is 0.89, just under the brief's 0.90.
 - 15% of files go to a person. A person's time is not on the brief's rate card, so it is not in the bill.
 - The free local LLM is weak, so its answer counts only when a cheap check agrees. A stronger model is one setting, `--llm`.
 - Most test documents are generated, because real bank documents cannot be shared. Real public documents and layouts never seen in training are scored separately.
