@@ -1,0 +1,1951 @@
+{
+  "split": "sealed",
+  "settings": {
+    "set": "stress",
+    "split": "sealed",
+    "seed": 7,
+    "model": "stream pilot",
+    "files": 799,
+    "pilot_files": 0,
+    "pilot_share": 0.25,
+    "trained_on": 0,
+    "accept_cutoff": 0.9,
+    "critical_hint_cutoff": 0.1,
+    "laptop_factor": 2.0,
+    "reader": "routed[tesseract-5.5.3.20260724-fast-none-turn4-sparse8|tesseract-5.5.3.20260724-fast-none-turn4-sparse8]",
+    "prep_version": "3",
+    "pilot_draws_for_ranges": 0,
+    "held_out_layouts": "audit_consolidated, bank_e, card_e, ccapp_e, eaadhaar_letter, gst_reg06_amended, itrv_b, loan_e, partnership_deed, salary_certificate, service_agreement, slip_e, title_report, voter_b, x_migration, xii_supp"
+  },
+  "files": {
+    "run": 799,
+    "accepted": 263,
+    "copied": 15,
+    "review": 506,
+    "set_aside": 15
+  },
+  "scores": {
+    "not_classified": {
+      "macro_f1": 0.5567239573397561,
+      "macro_f1_range": [
+        0.5567239573397561,
+        0.5567239573397561
+      ],
+      "draws": 1,
+      "types_scored": [
+        "Bank Statement",
+        "Legal Contract",
+        "Proof of Identity (Aadhaar/DL/Passport/PAN)",
+        "Proof of Address (Aadhaar/DL/Passport/Voter ID)",
+        "Loan application form",
+        "Salary Slip",
+        "ITR",
+        "Property & Collateral Documents (sale deed, title, valuation report)",
+        "Credit Card Application",
+        "Credit Card statement",
+        "Class 10 Marksheet",
+        "Class 12 Marksheet",
+        "Company Constitution & Board Resolution (MOA/AOA, incorporation, BR)",
+        "GST Registration / GST Return",
+        "Audited Financial Statements (Balance Sheet / P&L)"
+      ],
+      "per_type": {
+        "Bank Statement": {
+          "precision": 1.0,
+          "recall": 0.35714285714285715,
+          "f1": 0.5263157894736842,
+          "support": 28,
+          "precision_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "recall_range": [
+            0.20705611972458876,
+            0.5417002241777278
+          ],
+          "f1_range": [
+            0.5263157894736842,
+            0.5263157894736842
+          ]
+        },
+        "Legal Contract": {
+          "precision": 1.0,
+          "recall": 0.6551724137931034,
+          "f1": 0.7916666666666666,
+          "support": 29,
+          "precision_range": [
+            0.8318156346315496,
+            1.0
+          ],
+          "recall_range": [
+            0.47344776507155983,
+            0.8005949125080951
+          ],
+          "f1_range": [
+            0.7916666666666666,
+            0.7916666666666666
+          ]
+        },
+        "Proof of Identity (Aadhaar/DL/Passport/PAN)": {
+          "precision": 1.0,
+          "recall": 0.17721518987341772,
+          "f1": 0.3010752688172043,
+          "support": 79,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.10860327950089017,
+            0.2757639949119652
+          ],
+          "f1_range": [
+            0.3010752688172043,
+            0.3010752688172043
+          ]
+        },
+        "Proof of Address (Aadhaar/DL/Passport/Voter ID)": {
+          "precision": 1.0,
+          "recall": 0.04838709677419355,
+          "f1": 0.09230769230769231,
+          "support": 62,
+          "precision_range": [
+            0.43849391955098227,
+            1.0
+          ],
+          "recall_range": [
+            0.016591385000846108,
+            0.13288250384754152
+          ],
+          "f1_range": [
+            0.09230769230769231,
+            0.09230769230769231
+          ]
+        },
+        "Loan application form": {
+          "precision": 1.0,
+          "recall": 0.5396825396825397,
+          "f1": 0.7010309278350516,
+          "support": 63,
+          "precision_range": [
+            0.8984820937803899,
+            1.0
+          ],
+          "recall_range": [
+            0.41789036921596123,
+            0.656913345835743
+          ],
+          "f1_range": [
+            0.7010309278350516,
+            0.7010309278350516
+          ]
+        },
+        "Salary Slip": {
+          "precision": 1.0,
+          "recall": 0.35714285714285715,
+          "f1": 0.5263157894736842,
+          "support": 28,
+          "precision_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "recall_range": [
+            0.20705611972458876,
+            0.5417002241777278
+          ],
+          "f1_range": [
+            0.5263157894736842,
+            0.5263157894736842
+          ]
+        },
+        "ITR": {
+          "precision": 1.0,
+          "recall": 0.4375,
+          "f1": 0.6086956521739131,
+          "support": 32,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.2816508596944317,
+            0.6067469796877387
+          ],
+          "f1_range": [
+            0.6086956521739131,
+            0.6086956521739131
+          ]
+        },
+        "Property & Collateral Documents (sale deed, title, valuation report)": {
+          "precision": 1.0,
+          "recall": 0.6951219512195121,
+          "f1": 0.8201438848920863,
+          "support": 82,
+          "precision_range": [
+            0.936858991216536,
+            0.9999999999999999
+          ],
+          "recall_range": [
+            0.5886121722656341,
+            0.7841674590553105
+          ],
+          "f1_range": [
+            0.8201438848920863,
+            0.8201438848920863
+          ]
+        },
+        "Credit Card Application": {
+          "precision": 1.0,
+          "recall": 0.15625,
+          "f1": 0.2702702702702703,
+          "support": 32,
+          "precision_range": [
+            0.5655085052479191,
+            1.0
+          ],
+          "recall_range": [
+            0.06864319106627216,
+            0.31754492553566527
+          ],
+          "f1_range": [
+            0.2702702702702703,
+            0.2702702702702703
+          ]
+        },
+        "Credit Card statement": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285715,
+          "support": 35,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.25550504933307244,
+            0.5642758041848053
+          ],
+          "f1_range": [
+            0.5714285714285715,
+            0.5714285714285715
+          ]
+        },
+        "Class 10 Marksheet": {
+          "precision": 1.0,
+          "recall": 0.18518518518518517,
+          "f1": 0.3125,
+          "support": 54,
+          "precision_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "recall_range": [
+            0.10382574505942957,
+            0.3083620229137938
+          ],
+          "f1_range": [
+            0.3125,
+            0.3125
+          ]
+        },
+        "Class 12 Marksheet": {
+          "precision": 1.0,
+          "recall": 0.1956521739130435,
+          "f1": 0.32727272727272727,
+          "support": 46,
+          "precision_range": [
+            0.7008472464490407,
+            1.0
+          ],
+          "recall_range": [
+            0.10650490444121799,
+            0.331715377411692
+          ],
+          "f1_range": [
+            0.32727272727272727,
+            0.32727272727272727
+          ]
+        },
+        "Company Constitution & Board Resolution (MOA/AOA, incorporation, BR)": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 33,
+          "precision_range": [
+            0.8513404742740388,
+            1.0
+          ],
+          "recall_range": [
+            0.4960758179994997,
+            0.8024997053219629
+          ],
+          "f1_range": [
+            0.8,
+            0.8
+          ]
+        },
+        "GST Registration / GST Return": {
+          "precision": 1.0,
+          "recall": 0.64,
+          "f1": 0.7804878048780487,
+          "support": 25,
+          "precision_range": [
+            0.8063865817272802,
+            1.0
+          ],
+          "recall_range": [
+            0.44518154601046633,
+            0.7975234356826436
+          ],
+          "f1_range": [
+            0.7804878048780487,
+            0.7804878048780487
+          ]
+        },
+        "Audited Financial Statements (Balance Sheet / P&L)": {
+          "precision": 1.0,
+          "recall": 0.8541666666666666,
+          "f1": 0.9213483146067416,
+          "support": 48,
+          "precision_range": [
+            0.9143295511310926,
+            1.0
+          ],
+          "recall_range": [
+            0.7283255295714138,
+            0.9275184258620602
+          ],
+          "f1_range": [
+            0.9213483146067416,
+            0.9213483146067416
+          ]
+        }
+      }
+    },
+    "left_out": {
+      "macro_f1": 1.0,
+      "macro_f1_range": [
+        0.9863696487672508,
+        1.0
+      ],
+      "draws": 1,
+      "types_scored": [
+        "Bank Statement",
+        "Legal Contract",
+        "Proof of Identity (Aadhaar/DL/Passport/PAN)",
+        "Proof of Address (Aadhaar/DL/Passport/Voter ID)",
+        "Loan application form",
+        "Salary Slip",
+        "ITR",
+        "Property & Collateral Documents (sale deed, title, valuation report)",
+        "Credit Card Application",
+        "Credit Card statement",
+        "Class 10 Marksheet",
+        "Class 12 Marksheet",
+        "Company Constitution & Board Resolution (MOA/AOA, incorporation, BR)",
+        "GST Registration / GST Return",
+        "Audited Financial Statements (Balance Sheet / P&L)"
+      ],
+      "per_type": {
+        "Bank Statement": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10,
+          "precision_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "recall_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Legal Contract": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 19,
+          "precision_range": [
+            0.8318156346315496,
+            1.0
+          ],
+          "recall_range": [
+            0.8318156346315496,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Proof of Identity (Aadhaar/DL/Passport/PAN)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Proof of Address (Aadhaar/DL/Passport/Voter ID)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 3,
+          "precision_range": [
+            0.43849391955098227,
+            1.0
+          ],
+          "recall_range": [
+            0.43849391955098227,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Loan application form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 34,
+          "precision_range": [
+            0.8984820937803899,
+            1.0
+          ],
+          "recall_range": [
+            0.8984820937803899,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Salary Slip": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10,
+          "precision_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "recall_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "ITR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Property & Collateral Documents (sale deed, title, valuation report)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 57,
+          "precision_range": [
+            0.936858991216536,
+            0.9999999999999999
+          ],
+          "recall_range": [
+            0.936858991216536,
+            0.9999999999999999
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Credit Card Application": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 5,
+          "precision_range": [
+            0.5655085052479191,
+            1.0
+          ],
+          "recall_range": [
+            0.5655085052479191,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Credit Card statement": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Class 10 Marksheet": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10,
+          "precision_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "recall_range": [
+            0.7224598312333834,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Class 12 Marksheet": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 9,
+          "precision_range": [
+            0.7008472464490407,
+            1.0
+          ],
+          "recall_range": [
+            0.7008472464490407,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Company Constitution & Board Resolution (MOA/AOA, incorporation, BR)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22,
+          "precision_range": [
+            0.8513404742740388,
+            1.0
+          ],
+          "recall_range": [
+            0.8513404742740388,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "GST Registration / GST Return": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 16,
+          "precision_range": [
+            0.8063865817272802,
+            1.0
+          ],
+          "recall_range": [
+            0.8063865817272802,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        },
+        "Audited Financial Statements (Balance Sheet / P&L)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 41,
+          "precision_range": [
+            0.9143295511310926,
+            1.0
+          ],
+          "recall_range": [
+            0.9143295511310926,
+            1.0
+          ],
+          "f1_range": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "critical": {
+    "per_type": {
+      "Legal Contract": {
+        "recall": 1.0,
+        "recall_strict": 0.6551724137931034,
+        "recall_strict_range": [
+          0.6551724137931034,
+          0.6551724137931034
+        ]
+      },
+      "Proof of Identity (Aadhaar/DL/Passport/PAN)": {
+        "recall": 1.0,
+        "recall_strict": 0.17721518987341772,
+        "recall_strict_range": [
+          0.17721518987341772,
+          0.17721518987341772
+        ]
+      },
+      "Proof of Address (Aadhaar/DL/Passport/Voter ID)": {
+        "recall": 1.0,
+        "recall_strict": 0.04838709677419355,
+        "recall_strict_range": [
+          0.04838709677419355,
+          0.04838709677419355
+        ]
+      },
+      "Property & Collateral Documents (sale deed, title, valuation report)": {
+        "recall": 1.0,
+        "recall_strict": 0.6951219512195121,
+        "recall_strict_range": [
+          0.6951219512195121,
+          0.6951219512195121
+        ]
+      },
+      "Company Constitution & Board Resolution (MOA/AOA, incorporation, BR)": {
+        "recall": 1.0,
+        "recall_strict": 0.6666666666666666,
+        "recall_strict_range": [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      }
+    },
+    "pooled": 1.0,
+    "pooled_strict": 0.40350877192982454,
+    "kyc_family": 1.0,
+    "kyc_family_strict": 0.12056737588652482
+  },
+  "off_list": {
+    "total": 123,
+    "to_review": 123,
+    "wrongly_labelled": {}
+  },
+  "review_by_reason": {
+    "damaged": 15,
+    "empty": 15,
+    "id_document": 64,
+    "locked": 15,
+    "not_on_list": 23,
+    "several_parts": 20,
+    "unsupported": 15,
+    "unsure": 354
+  },
+  "unsure_by_cause": {
+    "below_cutoff": 130,
+    "critical_hint": 14,
+    "disagree": 16,
+    "no_sign": 195
+  },
+  "cost": {
+    "total": 2.2393999682222447,
+    "pilot": 0,
+    "run": 2.2393999682222447,
+    "per_run_file": 0.0028027534020303438,
+    "by_step": {
+      "decide": 0.010081422888902628,
+      "ocr": 1.9753851317778095,
+      "open": 0.22944741355553133,
+      "read": 0.024485999999999564
+    },
+    "by_lane": {
+      "cannot_open": 7.15830864198161e-05,
+      "picture": 0.0044078617799823226,
+      "text": 6.21974137117555e-05
+    },
+    "by_format": {
+      "eml": 0.00021153113888931047,
+      "jpg": 0.003583190631578857,
+      "pdf": 0.0027223009550158095,
+      "png": 0.003988600957264909,
+      "tiff": 0.003639252634920291,
+      "zip": 3.354038518525583e-05
+    },
+    "by_brief_format": {
+      "eml": 0.00021153113888931047,
+      "jpg": 0.003583190631578857,
+      "other": 3.354038518525583e-05,
+      "pdf": 0.0027223009550158095,
+      "png": 0.003988600957264909,
+      "tiff": 0.003639252634920291
+    }
+  },
+  "ocr": {
+    "pages": 472,
+    "mean_seconds": 1.8833120959746077,
+    "median_seconds": 1.7922656000000643,
+    "by_source": {
+      "generated": {
+        "pages": 472,
+        "mean_seconds": 1.8833120959746077
+      }
+    }
+  },
+  "by_tag": {
+    "bad_text_layer": {
+      "files": 20,
+      "correct": 14,
+      "wrong": 0,
+      "review": 6
+    },
+    "bilingual": {
+      "files": 50,
+      "correct": 11,
+      "wrong": 0,
+      "review": 39
+    },
+    "blurred": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "copy": {
+      "files": 30,
+      "correct": 14,
+      "wrong": 0,
+      "review": 16
+    },
+    "damaged": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    },
+    "empty": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    },
+    "exif_turned": {
+      "files": 6,
+      "correct": 2,
+      "wrong": 0,
+      "review": 4
+    },
+    "form:eml": {
+      "files": 32,
+      "correct": 4,
+      "wrong": 0,
+      "review": 28
+    },
+    "form:jpg": {
+      "files": 190,
+      "correct": 56,
+      "wrong": 0,
+      "review": 134
+    },
+    "form:png": {
+      "files": 39,
+      "correct": 7,
+      "wrong": 0,
+      "review": 32
+    },
+    "form:scanned_pdf": {
+      "files": 249,
+      "correct": 106,
+      "wrong": 0,
+      "review": 143
+    },
+    "form:tiff": {
+      "files": 14,
+      "correct": 6,
+      "wrong": 0,
+      "review": 8
+    },
+    "form:typed_pdf": {
+      "files": 260,
+      "correct": 99,
+      "wrong": 0,
+      "review": 161
+    },
+    "form:zip": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    },
+    "glare": {
+      "files": 6,
+      "correct": 2,
+      "wrong": 0,
+      "review": 4
+    },
+    "handwriting": {
+      "files": 6,
+      "correct": 5,
+      "wrong": 0,
+      "review": 1
+    },
+    "id:back_only": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "id:both_sides": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "id:context": {
+      "files": 45,
+      "correct": 1,
+      "wrong": 0,
+      "review": 44
+    },
+    "id:front_only": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "id:masked": {
+      "files": 8,
+      "correct": 0,
+      "wrong": 0,
+      "review": 8
+    },
+    "id:no_context": {
+      "files": 24,
+      "correct": 1,
+      "wrong": 0,
+      "review": 23
+    },
+    "id:same_doc_both_roles": {
+      "files": 18,
+      "correct": 0,
+      "wrong": 0,
+      "review": 18
+    },
+    "lang:hi": {
+      "files": 47,
+      "correct": 5,
+      "wrong": 0,
+      "review": 42
+    },
+    "lang:mr": {
+      "files": 18,
+      "correct": 16,
+      "wrong": 0,
+      "review": 2
+    },
+    "lang:ta": {
+      "files": 17,
+      "correct": 17,
+      "wrong": 0,
+      "review": 0
+    },
+    "locked": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    },
+    "long": {
+      "files": 20,
+      "correct": 20,
+      "wrong": 0,
+      "review": 0
+    },
+    "lookalike:bank_card": {
+      "files": 9,
+      "correct": 4,
+      "wrong": 0,
+      "review": 5
+    },
+    "lookalike:gst_invoice": {
+      "files": 8,
+      "correct": 0,
+      "wrong": 0,
+      "review": 8
+    },
+    "lookalike:itr_audit": {
+      "files": 8,
+      "correct": 6,
+      "wrong": 0,
+      "review": 2
+    },
+    "lookalike:legal_family": {
+      "files": 9,
+      "correct": 8,
+      "wrong": 0,
+      "review": 1
+    },
+    "lookalike:loan_ccapp": {
+      "files": 9,
+      "correct": 5,
+      "wrong": 0,
+      "review": 4
+    },
+    "lookalike:provisional": {
+      "files": 8,
+      "correct": 0,
+      "wrong": 0,
+      "review": 8
+    },
+    "lookalike:x_xii": {
+      "files": 9,
+      "correct": 4,
+      "wrong": 0,
+      "review": 5
+    },
+    "low_res": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "name:informative": {
+      "files": 15,
+      "correct": 4,
+      "wrong": 0,
+      "review": 11
+    },
+    "name:misleading": {
+      "files": 15,
+      "correct": 13,
+      "wrong": 0,
+      "review": 2
+    },
+    "name:uninformative": {
+      "files": 769,
+      "correct": 261,
+      "wrong": 0,
+      "review": 508
+    },
+    "off:account_opening_form": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "off:blank_page": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "off:cancelled_cheque": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "off:degree_certificate": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "off:form16": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "off:form26as": {
+      "files": 5,
+      "correct": 0,
+      "wrong": 0,
+      "review": 5
+    },
+    "off:gst_invoice": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    },
+    "off:house_photo": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "off:insurance_policy": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "off:provisional_accounts": {
+      "files": 13,
+      "correct": 0,
+      "wrong": 0,
+      "review": 13
+    },
+    "off:ration_card": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "off:salary_certificate": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "off:semester_marksheet": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "off:utility_bill": {
+      "files": 5,
+      "correct": 0,
+      "wrong": 0,
+      "review": 5
+    },
+    "old_font_hindi": {
+      "files": 20,
+      "correct": 0,
+      "wrong": 0,
+      "review": 20
+    },
+    "photocopy": {
+      "files": 6,
+      "correct": 3,
+      "wrong": 0,
+      "review": 3
+    },
+    "poor": {
+      "files": 42,
+      "correct": 9,
+      "wrong": 0,
+      "review": 33
+    },
+    "resaved_copy": {
+      "files": 30,
+      "correct": 19,
+      "wrong": 0,
+      "review": 11
+    },
+    "several:email_attachments": {
+      "files": 20,
+      "correct": 0,
+      "wrong": 0,
+      "review": 20
+    },
+    "several:loan_file": {
+      "files": 20,
+      "correct": 17,
+      "wrong": 0,
+      "review": 3
+    },
+    "several:pan_aadhaar": {
+      "files": 20,
+      "correct": 11,
+      "wrong": 0,
+      "review": 9
+    },
+    "skewed": {
+      "files": 6,
+      "correct": 3,
+      "wrong": 0,
+      "review": 3
+    },
+    "source:generated": {
+      "files": 799,
+      "correct": 278,
+      "wrong": 0,
+      "review": 521
+    },
+    "stamp_only_text": {
+      "files": 20,
+      "correct": 10,
+      "wrong": 0,
+      "review": 10
+    },
+    "stamp_over_text": {
+      "files": 6,
+      "correct": 1,
+      "wrong": 0,
+      "review": 5
+    },
+    "thumbnail": {
+      "files": 20,
+      "correct": 0,
+      "wrong": 0,
+      "review": 20
+    },
+    "turned": {
+      "files": 6,
+      "correct": 2,
+      "wrong": 0,
+      "review": 4
+    },
+    "very_long": {
+      "files": 20,
+      "correct": 20,
+      "wrong": 0,
+      "review": 0
+    },
+    "wrapper:cover_letter": {
+      "files": 12,
+      "correct": 0,
+      "wrong": 0,
+      "review": 12
+    },
+    "wrapper:email_body": {
+      "files": 32,
+      "correct": 4,
+      "wrong": 0,
+      "review": 28
+    },
+    "wrapper:fax_sheet": {
+      "files": 12,
+      "correct": 0,
+      "wrong": 0,
+      "review": 12
+    },
+    "wrapper:report_cover": {
+      "files": 12,
+      "correct": 0,
+      "wrong": 0,
+      "review": 12
+    },
+    "wrapper:stamp_paper": {
+      "files": 12,
+      "correct": 0,
+      "wrong": 0,
+      "review": 12
+    },
+    "wrong_extension": {
+      "files": 15,
+      "correct": 9,
+      "wrong": 0,
+      "review": 6
+    },
+    "zip": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    }
+  },
+  "by_source": {
+    "generated": {
+      "files": 799,
+      "correct": 278,
+      "wrong": 0,
+      "review": 521
+    }
+  },
+  "by_layout": {
+    "aadhaar_back": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    },
+    "aadhaar_both": {
+      "files": 24,
+      "correct": 0,
+      "wrong": 0,
+      "review": 24
+    },
+    "aadhaar_front": {
+      "files": 19,
+      "correct": 0,
+      "wrong": 0,
+      "review": 19
+    },
+    "account_opening_form": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "agreement_to_sell": {
+      "files": 5,
+      "correct": 1,
+      "wrong": 0,
+      "review": 4
+    },
+    "annual_report": {
+      "files": 17,
+      "correct": 16,
+      "wrong": 0,
+      "review": 1
+    },
+    "aoa": {
+      "files": 6,
+      "correct": 6,
+      "wrong": 0,
+      "review": 0
+    },
+    "audit_consolidated": {
+      "files": 4,
+      "correct": 3,
+      "wrong": 0,
+      "review": 1
+    },
+    "audit_full": {
+      "files": 13,
+      "correct": 10,
+      "wrong": 0,
+      "review": 3
+    },
+    "audit_llp": {
+      "files": 8,
+      "correct": 7,
+      "wrong": 0,
+      "review": 1
+    },
+    "audit_small": {
+      "files": 6,
+      "correct": 5,
+      "wrong": 0,
+      "review": 1
+    },
+    "bank_a": {
+      "files": 4,
+      "correct": 3,
+      "wrong": 0,
+      "review": 1
+    },
+    "bank_b": {
+      "files": 5,
+      "correct": 0,
+      "wrong": 0,
+      "review": 5
+    },
+    "bank_c": {
+      "files": 3,
+      "correct": 2,
+      "wrong": 0,
+      "review": 1
+    },
+    "bank_d": {
+      "files": 7,
+      "correct": 5,
+      "wrong": 0,
+      "review": 2
+    },
+    "bank_e": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "blank_page": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "board_resolution": {
+      "files": 5,
+      "correct": 5,
+      "wrong": 0,
+      "review": 0
+    },
+    "cancelled_cheque": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "card_a": {
+      "files": 5,
+      "correct": 4,
+      "wrong": 0,
+      "review": 1
+    },
+    "card_b": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "card_c": {
+      "files": 6,
+      "correct": 3,
+      "wrong": 0,
+      "review": 3
+    },
+    "card_d": {
+      "files": 8,
+      "correct": 7,
+      "wrong": 0,
+      "review": 1
+    },
+    "card_e": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "ccapp_a": {
+      "files": 3,
+      "correct": 1,
+      "wrong": 0,
+      "review": 2
+    },
+    "ccapp_b": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "ccapp_c": {
+      "files": 11,
+      "correct": 0,
+      "wrong": 0,
+      "review": 11
+    },
+    "ccapp_d": {
+      "files": 7,
+      "correct": 4,
+      "wrong": 0,
+      "review": 3
+    },
+    "ccapp_e": {
+      "files": 2,
+      "correct": 0,
+      "wrong": 0,
+      "review": 2
+    },
+    "coi": {
+      "files": 2,
+      "correct": 0,
+      "wrong": 0,
+      "review": 2
+    },
+    "degree_certificate": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "dl_a": {
+      "files": 8,
+      "correct": 0,
+      "wrong": 0,
+      "review": 8
+    },
+    "dl_b": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "eaadhaar_letter": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "form16": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "form26as": {
+      "files": 5,
+      "correct": 0,
+      "wrong": 0,
+      "review": 5
+    },
+    "gst_invoice": {
+      "files": 15,
+      "correct": 0,
+      "wrong": 0,
+      "review": 15
+    },
+    "gst_reg06": {
+      "files": 2,
+      "correct": 2,
+      "wrong": 0,
+      "review": 0
+    },
+    "gst_reg06_amended": {
+      "files": 6,
+      "correct": 4,
+      "wrong": 0,
+      "review": 2
+    },
+    "gstr1_summary": {
+      "files": 4,
+      "correct": 1,
+      "wrong": 0,
+      "review": 3
+    },
+    "gstr3b": {
+      "files": 7,
+      "correct": 5,
+      "wrong": 0,
+      "review": 2
+    },
+    "gstr9_annual": {
+      "files": 6,
+      "correct": 4,
+      "wrong": 0,
+      "review": 2
+    },
+    "house_photo": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "insurance_policy": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "itr1_a": {
+      "files": 8,
+      "correct": 4,
+      "wrong": 0,
+      "review": 4
+    },
+    "itr4_a": {
+      "files": 6,
+      "correct": 4,
+      "wrong": 0,
+      "review": 2
+    },
+    "itr_comp_a": {
+      "files": 5,
+      "correct": 5,
+      "wrong": 0,
+      "review": 0
+    },
+    "itrv_a": {
+      "files": 3,
+      "correct": 1,
+      "wrong": 0,
+      "review": 2
+    },
+    "itrv_b": {
+      "files": 8,
+      "correct": 0,
+      "wrong": 0,
+      "review": 8
+    },
+    "leave_licence": {
+      "files": 3,
+      "correct": 2,
+      "wrong": 0,
+      "review": 1
+    },
+    "loan_a": {
+      "files": 12,
+      "correct": 9,
+      "wrong": 0,
+      "review": 3
+    },
+    "loan_agreement": {
+      "files": 7,
+      "correct": 6,
+      "wrong": 0,
+      "review": 1
+    },
+    "loan_b": {
+      "files": 14,
+      "correct": 1,
+      "wrong": 0,
+      "review": 13
+    },
+    "loan_c": {
+      "files": 1,
+      "correct": 1,
+      "wrong": 0,
+      "review": 0
+    },
+    "loan_d": {
+      "files": 6,
+      "correct": 6,
+      "wrong": 0,
+      "review": 0
+    },
+    "loan_e": {
+      "files": 10,
+      "correct": 0,
+      "wrong": 0,
+      "review": 10
+    },
+    "moa": {
+      "files": 14,
+      "correct": 11,
+      "wrong": 0,
+      "review": 3
+    },
+    "mortgage_deed": {
+      "files": 7,
+      "correct": 7,
+      "wrong": 0,
+      "review": 0
+    },
+    "none": {
+      "files": 75,
+      "correct": 28,
+      "wrong": 0,
+      "review": 47
+    },
+    "pan_a": {
+      "files": 2,
+      "correct": 2,
+      "wrong": 0,
+      "review": 0
+    },
+    "pan_b": {
+      "files": 2,
+      "correct": 0,
+      "wrong": 0,
+      "review": 2
+    },
+    "pan_company": {
+      "files": 1,
+      "correct": 1,
+      "wrong": 0,
+      "review": 0
+    },
+    "partnership_deed": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "passport_address": {
+      "files": 3,
+      "correct": 0,
+      "wrong": 0,
+      "review": 3
+    },
+    "passport_data": {
+      "files": 20,
+      "correct": 0,
+      "wrong": 0,
+      "review": 20
+    },
+    "power_of_attorney": {
+      "files": 2,
+      "correct": 1,
+      "wrong": 0,
+      "review": 1
+    },
+    "provisional_accounts": {
+      "files": 13,
+      "correct": 0,
+      "wrong": 0,
+      "review": 13
+    },
+    "ration_card": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "rent_agreement": {
+      "files": 10,
+      "correct": 6,
+      "wrong": 0,
+      "review": 4
+    },
+    "salary_certificate": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "sale_deed_en": {
+      "files": 12,
+      "correct": 8,
+      "wrong": 0,
+      "review": 4
+    },
+    "sale_deed_hi": {
+      "files": 7,
+      "correct": 5,
+      "wrong": 0,
+      "review": 2
+    },
+    "sale_deed_mr": {
+      "files": 18,
+      "correct": 16,
+      "wrong": 0,
+      "review": 2
+    },
+    "sale_deed_ta": {
+      "files": 17,
+      "correct": 17,
+      "wrong": 0,
+      "review": 0
+    },
+    "semester_marksheet": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "service_agreement": {
+      "files": 7,
+      "correct": 4,
+      "wrong": 0,
+      "review": 3
+    },
+    "slip_a": {
+      "files": 8,
+      "correct": 6,
+      "wrong": 0,
+      "review": 2
+    },
+    "slip_b": {
+      "files": 6,
+      "correct": 0,
+      "wrong": 0,
+      "review": 6
+    },
+    "slip_c": {
+      "files": 3,
+      "correct": 2,
+      "wrong": 0,
+      "review": 1
+    },
+    "slip_d": {
+      "files": 6,
+      "correct": 2,
+      "wrong": 0,
+      "review": 4
+    },
+    "slip_e": {
+      "files": 3,
+      "correct": 0,
+      "wrong": 0,
+      "review": 3
+    },
+    "title_report": {
+      "files": 3,
+      "correct": 0,
+      "wrong": 0,
+      "review": 3
+    },
+    "utility_bill": {
+      "files": 5,
+      "correct": 0,
+      "wrong": 0,
+      "review": 5
+    },
+    "valuation_report": {
+      "files": 5,
+      "correct": 3,
+      "wrong": 0,
+      "review": 2
+    },
+    "voter_a": {
+      "files": 4,
+      "correct": 3,
+      "wrong": 0,
+      "review": 1
+    },
+    "voter_b": {
+      "files": 5,
+      "correct": 0,
+      "wrong": 0,
+      "review": 5
+    },
+    "x_board_a": {
+      "files": 8,
+      "correct": 4,
+      "wrong": 0,
+      "review": 4
+    },
+    "x_board_b": {
+      "files": 29,
+      "correct": 0,
+      "wrong": 0,
+      "review": 29
+    },
+    "x_board_c": {
+      "files": 3,
+      "correct": 1,
+      "wrong": 0,
+      "review": 2
+    },
+    "x_grades": {
+      "files": 7,
+      "correct": 5,
+      "wrong": 0,
+      "review": 2
+    },
+    "x_migration": {
+      "files": 7,
+      "correct": 0,
+      "wrong": 0,
+      "review": 7
+    },
+    "xii_board_a": {
+      "files": 9,
+      "correct": 3,
+      "wrong": 0,
+      "review": 6
+    },
+    "xii_board_b": {
+      "files": 11,
+      "correct": 0,
+      "wrong": 0,
+      "review": 11
+    },
+    "xii_board_c": {
+      "files": 9,
+      "correct": 0,
+      "wrong": 0,
+      "review": 9
+    },
+    "xii_stream": {
+      "files": 7,
+      "correct": 2,
+      "wrong": 0,
+      "review": 5
+    },
+    "xii_supp": {
+      "files": 10,
+      "correct": 4,
+      "wrong": 0,
+      "review": 6
+    }
+  },
+  "by_layout_seen": {
+    "held_out": {
+      "files": 101,
+      "correct": 15,
+      "wrong": 0,
+      "review": 86
+    },
+    "seen": {
+      "files": 698,
+      "correct": 263,
+      "wrong": 0,
+      "review": 435
+    }
+  },
+  "by_language": {
+    "en": {
+      "files": 570,
+      "correct": 212,
+      "wrong": 0,
+      "review": 358
+    },
+    "hi": {
+      "files": 47,
+      "correct": 5,
+      "wrong": 0,
+      "review": 42
+    },
+    "hi+en": {
+      "files": 117,
+      "correct": 25,
+      "wrong": 0,
+      "review": 92
+    },
+    "mr": {
+      "files": 18,
+      "correct": 16,
+      "wrong": 0,
+      "review": 2
+    },
+    "mr+en": {
+      "files": 3,
+      "correct": 2,
+      "wrong": 0,
+      "review": 1
+    },
+    "ta": {
+      "files": 17,
+      "correct": 17,
+      "wrong": 0,
+      "review": 0
+    },
+    "ta+en": {
+      "files": 27,
+      "correct": 1,
+      "wrong": 0,
+      "review": 26
+    }
+  },
+  "by_tag_group": {
+    "cannot_open": {
+      "files": 60,
+      "correct": 0,
+      "wrong": 0,
+      "review": 60
+    },
+    "duplicates": {
+      "files": 60,
+      "correct": 33,
+      "wrong": 0,
+      "review": 27
+    },
+    "hard_to_read": {
+      "files": 60,
+      "correct": 18,
+      "wrong": 0,
+      "review": 42
+    },
+    "id_role": {
+      "files": 69,
+      "correct": 2,
+      "wrong": 0,
+      "review": 67
+    },
+    "language": {
+      "files": 132,
+      "correct": 49,
+      "wrong": 0,
+      "review": 83
+    },
+    "lookalike": {
+      "files": 60,
+      "correct": 27,
+      "wrong": 0,
+      "review": 33
+    },
+    "misleading": {
+      "files": 30,
+      "correct": 22,
+      "wrong": 0,
+      "review": 8
+    },
+    "off_list": {
+      "files": 108,
+      "correct": 0,
+      "wrong": 0,
+      "review": 108
+    },
+    "several": {
+      "files": 60,
+      "correct": 28,
+      "wrong": 0,
+      "review": 32
+    },
+    "size": {
+      "files": 60,
+      "correct": 40,
+      "wrong": 0,
+      "review": 20
+    },
+    "text_traps": {
+      "files": 60,
+      "correct": 24,
+      "wrong": 0,
+      "review": 36
+    },
+    "wrapper_first": {
+      "files": 80,
+      "correct": 4,
+      "wrong": 0,
+      "review": 76
+    }
+  },
+  "by_brief_format": {
+    "eml": {
+      "files": 32,
+      "correct": 4,
+      "wrong": 0,
+      "review": 28
+    },
+    "jpg": {
+      "files": 190,
+      "correct": 56,
+      "wrong": 0,
+      "review": 134
+    },
+    "other": {
+      "files": 30,
+      "correct": 0,
+      "wrong": 0,
+      "review": 30
+    },
+    "pdf": {
+      "files": 494,
+      "correct": 205,
+      "wrong": 0,
+      "review": 289
+    },
+    "png": {
+      "files": 39,
+      "correct": 7,
+      "wrong": 0,
+      "review": 32
+    },
+    "tiff": {
+      "files": 14,
+      "correct": 6,
+      "wrong": 0,
+      "review": 8
+    }
+  },
+  "projection": null,
+  "projection_note": "The stress set is not priced: every hard case is over-represented in it, so it is not a picture of the real bucket.",
+  "notes": [
+    "Small model trained on the pilot's true labels (temporary; plan 3 uses LLM labels).",
+    "Cut-offs are provisional.",
+    "Unsure files go straight to review: the fixes and the LLM arrive in plan 3.",
+    "Aadhaar, driving licence and passport go to review as 'id_document' until plan 3's identity-or-address rule.",
+    "An email with more than one attachment goes to review ('several_parts') until plan 3 judges every attachment; other files holding several documents are judged from page one.",
+    "Pilot files with a held-out layout are neither trained on nor scored, so those layouts are unseen in training.",
+    "Real public documents are labelled from their publishers' titles. The development ones were also read, and one label was corrected; the sealed ones are never opened.",
+    "OCR seconds were measured while several pages were read in parallel, which can only raise the bill.",
+    "Costs repeat between runs to within about 1%: file-opening and OCR seconds are replayed from the first run, while training and decision time are measured live."
+  ]
+}

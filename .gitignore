@@ -1,0 +1,15 @@
+.venv/
+data/
+cache/
+docs/brief/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.superpowers/
+tools/
+
+# Working notes kept out of the published repository
+docs/how-the-system-works.md
+docs/2026-11-27-document-classification-design.md
+docs/superpowers/
+docs/*two-page*

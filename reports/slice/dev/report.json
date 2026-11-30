@@ -1,0 +1,459 @@
+{
+  "split": "dev",
+  "files": {
+    "run": 195,
+    "accepted": 97,
+    "copied": 5,
+    "review": 91,
+    "set_aside": 2
+  },
+  "scores": {
+    "not_classified": {
+      "macro_f1": 0.6793005687123335,
+      "macro_f1_range": [
+        0.5408192928334123,
+        0.7036438952834912
+      ],
+      "draws": 51,
+      "types_scored": [
+        "Bank Statement",
+        "Loan application form",
+        "Salary Slip",
+        "ITR",
+        "Credit Card statement"
+      ],
+      "per_type": {
+        "Bank Statement": {
+          "precision": 1.0,
+          "recall": 0.25925925925925924,
+          "f1": 0.4117647058823529,
+          "support": 54,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.16118507964793902,
+            0.38931144880217294
+          ]
+        },
+        "Loan application form": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.888888888888889,
+          "support": 30,
+          "precision_range": [
+            0.8620194241710247,
+            1.0
+          ],
+          "recall_range": [
+            0.6269395261897256,
+            0.9049502189759876
+          ]
+        },
+        "Salary Slip": {
+          "precision": 1.0,
+          "recall": 0.45714285714285713,
+          "f1": 0.6274509803921569,
+          "support": 35,
+          "precision_range": [
+            0.8063865817272802,
+            1.0
+          ],
+          "recall_range": [
+            0.3046577363376085,
+            0.6181054865986247
+          ]
+        },
+        "ITR": {
+          "precision": 1.0,
+          "recall": 0.8780487804878049,
+          "f1": 0.9350649350649352,
+          "support": 41,
+          "precision_range": [
+            0.9035781695514236,
+            1.0
+          ],
+          "recall_range": [
+            0.7445549235115514,
+            0.9467674200265919
+          ]
+        },
+        "Credit Card statement": {
+          "precision": 1.0,
+          "recall": 0.36363636363636365,
+          "f1": 0.5333333333333333,
+          "support": 33,
+          "precision_range": [
+            0.7574992425007574,
+            1.0
+          ],
+          "recall_range": [
+            0.22186966167959873,
+            0.5338412737846591
+          ]
+        }
+      }
+    },
+    "left_out": {
+      "macro_f1": 1.0,
+      "macro_f1_range": [
+        0.9637042523922542,
+        1.0
+      ],
+      "draws": 51,
+      "types_scored": [
+        "Bank Statement",
+        "Loan application form",
+        "Salary Slip",
+        "ITR",
+        "Credit Card statement"
+      ],
+      "per_type": {
+        "Bank Statement": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "precision_range": [
+            0.7846829880728186,
+            1.0
+          ],
+          "recall_range": [
+            0.7846829880728186,
+            1.0
+          ]
+        },
+        "Loan application form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24,
+          "precision_range": [
+            0.8620194241710247,
+            1.0
+          ],
+          "recall_range": [
+            0.8620194241710247,
+            1.0
+          ]
+        },
+        "Salary Slip": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 16,
+          "precision_range": [
+            0.8063865817272802,
+            1.0
+          ],
+          "recall_range": [
+            0.8063865817272802,
+            1.0
+          ]
+        },
+        "ITR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 36,
+          "precision_range": [
+            0.9035781695514236,
+            1.0
+          ],
+          "recall_range": [
+            0.9035781695514236,
+            1.0
+          ]
+        },
+        "Credit Card statement": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "precision_range": [
+            0.7574992425007574,
+            1.0
+          ],
+          "recall_range": [
+            0.7574992425007574,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "critical": {
+    "per_type": {},
+    "pooled": null,
+    "pooled_strict": null,
+    "kyc_family": null
+  },
+  "review_by_reason": {
+    "damaged": 1,
+    "empty": 2,
+    "locked": 3,
+    "unsure": 87
+  },
+  "unsure_by_cause": {
+    "below_cutoff": 16,
+    "no_sign": 71
+  },
+  "cost": {
+    "total": 0.5432480842222553,
+    "pilot": 0.12614588666663898,
+    "run": 0.4171021975556164,
+    "per_run_file": 0.0021389856284903404,
+    "by_step": {
+      "decide": 0.0017349537777853487,
+      "ocr": 0.3617327948888932,
+      "open": 0.047562448888937875,
+      "pilot:ocr": 0.11092680355555787,
+      "pilot:open": 0.012568803999965891,
+      "pilot:read": 0.002046000000000002,
+      "pilot:train": 0.0006042791111152231,
+      "read": 0.006072000000000007
+    },
+    "by_lane": {
+      "cannot_open": 7.688744444238708e-05,
+      "picture": 0.0033630632321595684,
+      "text": 4.754348821545401e-05
+    },
+    "by_format": {
+      "jpg": 0.002714824558922415,
+      "pdf": 0.0019064582524445535,
+      "png": 0.0027691900683768545,
+      "tiff": 0.002418465212123111
+    }
+  },
+  "ocr": {
+    "pages": 116,
+    "mean_seconds": 1.4032737732758789,
+    "median_seconds": 1.2662618499998644
+  },
+  "by_tag": {
+    "copy": {
+      "files": 9,
+      "correct": 5,
+      "wrong": 0,
+      "review": 4
+    },
+    "damaged": {
+      "files": 1,
+      "correct": 0,
+      "wrong": 0,
+      "review": 1
+    },
+    "empty": {
+      "files": 2,
+      "correct": 0,
+      "wrong": 0,
+      "review": 2
+    },
+    "form:jpg": {
+      "files": 33,
+      "correct": 15,
+      "wrong": 0,
+      "review": 18
+    },
+    "form:png": {
+      "files": 13,
+      "correct": 3,
+      "wrong": 0,
+      "review": 10
+    },
+    "form:scanned_pdf": {
+      "files": 46,
+      "correct": 14,
+      "wrong": 0,
+      "review": 32
+    },
+    "form:tiff": {
+      "files": 22,
+      "correct": 10,
+      "wrong": 0,
+      "review": 12
+    },
+    "form:typed_pdf": {
+      "files": 49,
+      "correct": 31,
+      "wrong": 0,
+      "review": 18
+    },
+    "locked": {
+      "files": 3,
+      "correct": 0,
+      "wrong": 0,
+      "review": 3
+    },
+    "name:informative": {
+      "files": 42,
+      "correct": 24,
+      "wrong": 0,
+      "review": 18
+    },
+    "name:misleading": {
+      "files": 9,
+      "correct": 5,
+      "wrong": 0,
+      "review": 4
+    },
+    "name:uninformative": {
+      "files": 144,
+      "correct": 73,
+      "wrong": 0,
+      "review": 71
+    },
+    "poor": {
+      "files": 23,
+      "correct": 0,
+      "wrong": 0,
+      "review": 23
+    },
+    "source:readymade": {
+      "files": 30,
+      "correct": 29,
+      "wrong": 0,
+      "review": 1
+    },
+    "turned": {
+      "files": 8,
+      "correct": 4,
+      "wrong": 0,
+      "review": 4
+    },
+    "wrong_extension": {
+      "files": 1,
+      "correct": 0,
+      "wrong": 0,
+      "review": 1
+    }
+  },
+  "by_source": {
+    "generated": {
+      "files": 165,
+      "correct": 73,
+      "wrong": 0,
+      "review": 92
+    },
+    "readymade": {
+      "files": 30,
+      "correct": 29,
+      "wrong": 0,
+      "review": 1
+    }
+  },
+  "by_layout": {
+    "bank_a": {
+      "files": 19,
+      "correct": 0,
+      "wrong": 0,
+      "review": 19
+    },
+    "bank_b": {
+      "files": 20,
+      "correct": 0,
+      "wrong": 0,
+      "review": 20
+    },
+    "card_a": {
+      "files": 16,
+      "correct": 12,
+      "wrong": 0,
+      "review": 4
+    },
+    "card_b": {
+      "files": 17,
+      "correct": 0,
+      "wrong": 0,
+      "review": 17
+    },
+    "itr1_a": {
+      "files": 16,
+      "correct": 12,
+      "wrong": 0,
+      "review": 4
+    },
+    "itrv_a": {
+      "files": 10,
+      "correct": 9,
+      "wrong": 0,
+      "review": 1
+    },
+    "loan_a": {
+      "files": 16,
+      "correct": 13,
+      "wrong": 0,
+      "review": 3
+    },
+    "loan_b": {
+      "files": 14,
+      "correct": 11,
+      "wrong": 0,
+      "review": 3
+    },
+    "none": {
+      "files": 2,
+      "correct": 0,
+      "wrong": 0,
+      "review": 2
+    },
+    "ready:bank_statements": {
+      "files": 15,
+      "correct": 14,
+      "wrong": 0,
+      "review": 1
+    },
+    "ready:itr": {
+      "files": 15,
+      "correct": 15,
+      "wrong": 0,
+      "review": 0
+    },
+    "slip_a": {
+      "files": 17,
+      "correct": 16,
+      "wrong": 0,
+      "review": 1
+    },
+    "slip_b": {
+      "files": 18,
+      "correct": 0,
+      "wrong": 0,
+      "review": 18
+    }
+  },
+  "projection": {
+    "per_format": {
+      "pdf": 0.0019064582524445535,
+      "jpg": 0.002714824558922415,
+      "tiff": 0.002418465212123111,
+      "docx": 0.0022209779234443113,
+      "png": 0.0027691900683768545,
+      "eml": 0.0022209779234443113,
+      "xlsx": 0.0022209779234443113,
+      "txt": 0.0022209779234443113,
+      "pptx": 0.0022209779234443113,
+      "other": 0.0022209779234443113
+    },
+    "assumed_formats": [
+      "docx",
+      "eml",
+      "xlsx",
+      "txt",
+      "pptx",
+      "other"
+    ],
+    "before_buffer": 11115.062672597902,
+    "buffer": 1667.2594008896851,
+    "total": 12782.322073487587,
+    "within_budget": true,
+    "fixed_costs": 10.173055376341852
+  },
+  "notes": [
+    "Small model trained on true labels (temporary).",
+    "Cut-offs are provisional.",
+    "Five types only; the projection is not the final bill.",
+    "Costs repeat between runs to within about 1%: file-opening and OCR seconds are replayed from the first run, while training and decision time are measured live."
+  ]
+}

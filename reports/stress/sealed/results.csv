@@ -1,0 +1,800 @@
+key,outcome,label,reason,detail,lane,real_format,cost
+applications/APP00049/doc_09242.pdf,review,,unsure,below_cutoff|critical_hint,text,pdf,0.000096
+applications/APP00034/Screenshot_20210604-071410.png,review,,unsure,no_sign,picture,png,0.003611
+uploads/2019/01/document (6).pdf,review,,unsure,no_sign,picture,pdf,0.003617
+uploads/2022/08/doc_09025.pdf,review,,unsure,no_sign,picture,pdf,0.004380
+applications/APP00038/IMG_1676.jpg,review,,unsure,no_sign,picture,jpg,0.001281
+applications/APP00051/light_bill.jpg,accepted,6,,,picture,jpg,0.004114
+uploads/2024/05/document (1).pdf,accepted,15,,,text,pdf,0.000083
+applications/APP00037/scan6866.pdf,review,,unsure,below_cutoff,text,pdf,0.000050
+scans/2025-10-30/batch_44/SCN_1779.pdf,review,,damaged,,cannot_open,pdf,0.000062
+scans/2019-11-30/batch_54/SCN_1108.pdf,review,,unsure,no_sign,picture,pdf,0.004967
+applications/APP00056/3849d973.jpg,review,,id_document,aadhaar,picture,jpg,0.003494
+applications/APP00038/IMG_9309.jpg,review,,unsure,below_cutoff,picture,jpg,0.005589
+applications/APP00006/salary_slip_oct.jpg,accepted,2,,,picture,jpg,0.004983
+uploads/2024/11/doc_07800.pdf,review,,unsure,no_sign,text,pdf,0.000047
+uploads/2024/05/scan8143.pdf,review,,unsure,below_cutoff,picture,pdf,0.005175
+scans/2024-12-26/batch_43/SCN_8127.pdf,review,,unsure,no_sign,text,pdf,0.000085
+scans/2020-03-21/batch_15/SCN_1739.pdf,review,,damaged,,cannot_open,pdf,0.000071
+scans/2021-04-28/batch_39/SCN_1222.jpg,review,,unsure,no_sign,picture,jpg,0.003706
+applications/APP00040/address_proof.jpg,review,,unsure,no_sign,picture,jpg,0.004601
+scans/2024-12-26/batch_43/SCN_6870.jpg,accepted,15,,,picture,jpg,0.005061
+applications/APP00027/5b22495b.jpg,review,,unsure,no_sign,picture,jpg,0.004443
+scans/2019-12-16/batch_43/SCN_3512.eml,review,,several_parts,,text,eml,0.000093
+applications/APP00027/IMG_9658.jpg,review,,not_on_list,,picture,jpg,0.003204
+scans/2022-11-03/batch_32/SCN_1347.png,review,,unsure,no_sign,picture,png,0.002995
+applications/APP00054/doc_09325.pdf,accepted,6,,,picture,pdf,0.005100
+uploads/2024/11/33c8d911.pdf,accepted,9,,,text,pdf,0.000047
+uploads/2024/05/document (3).pdf,accepted,3,,,picture,pdf,0.004371
+applications/APP00014/document (9).pdf,accepted,15,,,text,pdf,0.000079
+uploads/2024/07/doc_05658.pdf,review,,unsure,no_sign,picture,pdf,0.004050
+applications/APP00038/e0cb4fa0.pdf,accepted,15,,,text,pdf,0.000077
+uploads/2021/10/scan3594.pdf,accepted,5,,,picture,pdf,0.004391
+applications/APP00008/e641dabc.pdf,review,,unsure,no_sign,picture,pdf,0.012949
+scans/2019-04-18/batch_51/SCN_5729.pdf,review,,unsure,critical_hint,picture,pdf,0.006486
+applications/APP00039/doc_07427.pdf,review,,not_on_list,,text,pdf,0.000050
+applications/APP00042/scan4811.pdf,review,,unsure,below_cutoff,picture,pdf,0.005710
+uploads/2021/10/f73f8470.pdf,accepted,8,,,picture,pdf,0.005414
+applications/APP00021/scan5148.pdf,review,,unsure,below_cutoff,picture,pdf,0.004133
+scans/2019-12-16/batch_43/SCN_6819.pdf,review,,unsure,no_sign,picture,pdf,0.004507
+uploads/2024/11/scan9855.pdf,accepted,14,,,text,pdf,0.000055
+applications/APP00044/IMG_1653.jpg,review,,unsure,below_cutoff,picture,jpg,0.004654
+scans/2022-02-08/batch_27/SCN_9556.pdf,review,,unsure,no_sign,text,pdf,0.000048
+applications/APP00041/WhatsApp Image 2024-10-15 at 16.44.45.jpeg,review,,id_document,aadhaar,picture,jpg,0.004004
+applications/APP00007/doc_03853.pdf,accepted,11,,,text,pdf,0.000060
+uploads/2024/05/Screenshot_20240505-031158.png,review,,id_document,aadhaar,picture,png,0.004115
+uploads/2024/07/doc_00054.zip,review,,unsupported,,cannot_open,zip,0.000039
+applications/APP00040/WhatsApp Image 2022-08-27 at 19.53.40.jpeg,review,,id_document,aadhaar,picture,jpg,0.004272
+applications/APP00007/5c0d585f.pdf,accepted,8,,,text,pdf,0.000086
+applications/APP00018/doc_00536.pdf,accepted,8,,,picture,pdf,0.007897
+applications/APP00006/passport_copy.pdf,review,,id_document,passport,text,pdf,0.000051
+applications/APP00014/WhatsApp Image 2023-03-17 at 23.49.33.jpeg,review,,unsure,no_sign,picture,jpg,0.001253
+scans/2024-08-16/batch_10/SCN_6572.pdf,review,,unsure,below_cutoff,picture,pdf,0.005201
+applications/APP00014/scan8552.pdf,accepted,5,,,picture,pdf,0.005364
+applications/APP00023/0b0fa387.pdf,review,,id_document,driving_licence,picture,pdf,0.004647
+applications/APP00024/SCN_03883.tiff,review,,unsure,below_cutoff,picture,tiff,0.003741
+uploads/2024/07/WhatsApp Image 2024-07-08 at 07.27.52.jpeg,review,,unsure,no_sign,picture,jpg,0.001095
+scans/2025-03-29/batch_36/SCN_0438.pdf,review,,unsure,below_cutoff,text,pdf,0.000049
+scans/2024-08-16/batch_10/SCN_9152.pdf,review,,unsure,no_sign,picture,pdf,0.001831
+applications/APP00006/7b3a114b.pdf,review,,unsure,no_sign,text,pdf,0.000047
+scans/2024-12-26/batch_43/SCN_1787.jpg,accepted,10,,,picture,jpg,0.004291
+applications/APP00014/0ae5f660.jpg,review,,unsure,below_cutoff,picture,jpg,0.004352
+uploads/2025/05/ration_card.pdf,review,,unsure,below_cutoff,text,pdf,0.000045
+scans/2024-08-16/batch_10/SCN_0945.pdf,review,,unsure,below_cutoff,picture,pdf,0.005377
+applications/APP00006/7c30bfcf.eml,accepted,8,,,text,eml,0.000070
+uploads/2019/01/doc_05005.pdf,review,,unsure,no_sign,text,pdf,0.000049
+applications/APP00016/def89d63.jpg,accepted,8,,,picture,jpg,0.006152
+scans/2020-03-21/batch_15/SCN_9336.pdf,review,,id_document,aadhaar,picture,pdf,0.004820
+applications/APP00051/scan4330.eml,review,,several_parts,,text,eml,0.000088
+applications/APP00040/scan5995.pdf,review,,not_on_list,,picture,pdf,0.004838
+uploads/2024/07/IMG_9490.jpg,review,,unsure,no_sign,picture,jpg,0.004466
+applications/APP00022/6fb209ad.pdf,accepted,8,,,picture,pdf,0.006118
+scans/2021-04-28/batch_39/SCN_5859.tif,review,,unsure,no_sign,picture,tiff,0.001809
+scans/2025-03-13/batch_44/SCN_2497.pdf,review,,unsure,below_cutoff,picture,pdf,0.004069
+applications/APP00037/scan7748.pdf,review,,unsure,no_sign,picture,pdf,0.004941
+uploads/2024/07/document (6).pdf,accepted,12,,,picture,pdf,0.005330
+applications/APP00013/edc31e81.pdf,accepted,2,,,picture,pdf,0.006343
+applications/APP00001/image878.png,review,,id_document,aadhaar,picture,png,0.004144
+scans/2022-11-03/batch_32/SCN_1243.pdf,review,,unsure,no_sign,text,pdf,0.000042
+applications/APP00053/174b2f44.jpg,review,,unsure,no_sign,picture,jpg,0.003553
+applications/APP00033/Screenshot_20210725-140131.png,review,,unsure,no_sign,picture,png,0.003594
+applications/APP00024/document (8).pdf,review,,unsure,no_sign,picture,pdf,0.005763
+scans/2025-03-29/batch_36/SCN_3850.pdf,review,,unsure,below_cutoff,picture,pdf,0.004422
+applications/APP00013/scan6289.pdf,accepted,8,,,picture,pdf,0.009024
+scans/2025-10-30/batch_44/SCN_3584.pdf,review,,id_document,aadhaar,picture,pdf,0.004652
+applications/APP00041/scan8416.pdf,accepted,8,,,text,pdf,0.000091
+scans/2022-11-03/batch_32/SCN_5504.jpg,review,,unsure,below_cutoff,picture,jpg,0.003327
+applications/APP00053/IMG_8441.jpg,review,,unsure,below_cutoff,picture,jpg,0.004205
+scans/2022-07-15/batch_46/SCN_6467.pdf,review,,not_on_list,,text,pdf,0.000047
+applications/APP00021/scan4711.pdf,review,,not_on_list,,picture,pdf,0.005325
+scans/2024-12-26/batch_43/SCN_1825.pdf,review,,id_document,aadhaar,picture,pdf,0.004412
+applications/APP00027/Screenshot_20250604-174429.png,review,,unsure,no_sign,picture,png,0.003704
+applications/APP00037/scan4136.pdf,accepted,13,,,picture,pdf,0.006235
+applications/APP00041/86be28fd.jpg,review,,unsure,disagree,picture,jpg,0.004523
+uploads/2021/10/scan4032.pdf,review,,unsure,no_sign,text,pdf,0.000048
+scans/2021-04-28/batch_39/SCN_1568.pdf,accepted,8,,,text,pdf,0.000088
+applications/APP00006/IMG_0432.jpg,review,,unsure,no_sign,picture,jpg,0.001177
+applications/APP00039/WhatsApp Image 2021-04-08 at 04.26.50.jpeg,accepted,13,,,text,pdf,0.000060
+applications/APP00013/e05ab5de.pdf,review,,unsure,below_cutoff,picture,pdf,0.005484
+applications/APP00022/f44548c0.pdf,accepted,14,,,text,pdf,0.000055
+scans/2021-04-28/batch_39/SCN_7606.pdf,review,,unsure,no_sign,text,pdf,0.000051
+applications/APP00010/scan4508.pdf,review,,damaged,,cannot_open,pdf,0.000067
+scans/2022-09-11/batch_59/SCN_2305.zip,review,,unsupported,,cannot_open,zip,0.000033
+scans/2024-08-16/batch_10/SCN_4238.pdf,review,,unsure,no_sign,picture,pdf,0.004118
+applications/APP00018/ec06a7c6.pdf,review,,unsure,below_cutoff,picture,pdf,0.005612
+applications/APP00027/IMG_7628.jpg,review,,id_document,aadhaar,picture,jpg,0.003898
+uploads/2022/08/GST_REG06_7645.jpg,accepted,10,,,picture,jpg,0.005447
+scans/2024-12-26/batch_43/SCN_6439.pdf,review,,id_document,passport,picture,pdf,0.004436
+applications/APP00024/cheque.pdf,review,,unsure,below_cutoff,picture,pdf,0.004144
+uploads/2022/08/IMG_7950.jpg,review,,unsure,no_sign,picture,jpg,0.001116
+uploads/2023/07/WhatsApp Image 2023-07-05 at 14.59.19.jpeg,review,,unsure,no_sign,picture,jpg,0.009204
+applications/APP00022/doc_07590.eml,review,,several_parts,,text,eml,0.000088
+applications/APP00040/3b49d9ce.pdf,accepted,8,,,text,pdf,0.000068
+applications/APP00034/document (6).pdf,review,,locked,,cannot_open,pdf,0.000121
+applications/APP00021/scan8957.pdf,accepted,15,,,text,pdf,0.000081
+uploads/2025/05/document (5).pdf,review,,unsure,below_cutoff,picture,pdf,0.004426
+uploads/2024/05/doc_01895.zip,review,,unsupported,,cannot_open,zip,0.000033
+scans/2020-03-21/batch_15/SCN_9849.pdf,review,,unsure,no_sign,picture,pdf,0.004549
+applications/APP00033/SCN_00467.tiff,review,,unsure,no_sign,picture,tiff,0.002526
+scans/2024-08-16/batch_10/SCN_4125.tif,accepted,5,,,picture,tiff,0.003532
+applications/APP00044/IMG_1021.jpg,review,,unsure,below_cutoff,picture,jpg,0.003322
+applications/APP00022/document (4).zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00006/aa672836.pdf,review,,unsure,no_sign,picture,pdf,0.002379
+uploads/2025/05/WhatsApp Image 2025-05-02 at 18.04.18.jpeg,review,,not_on_list,,picture,jpg,0.002773
+applications/APP00014/scan3911.pdf,accepted,10,,,picture,pdf,0.007095
+uploads/2024/07/registered sale deed.jpg,accepted,8,,,picture,jpg,0.007579
+applications/APP00018/WhatsApp Image 2020-09-30 at 11.56.18.jpeg,review,,unsure,disagree,picture,jpg,0.001967
+applications/APP00041/050df2a5.pdf,review,,unsure,no_sign,text,pdf,0.000048
+applications/APP00049/WhatsApp Image 2019-05-19 at 12.27.37.jpeg,review,,id_document,aadhaar,picture,jpg,0.003932
+uploads/2025/05/9c1cc3ed.jpg,review,,unsure,no_sign,picture,jpg,0.001211
+applications/APP00054/f6059909.pdf,review,,unsure,no_sign,picture,pdf,0.004132
+scans/2025-10-02/batch_10/SCN_8627.pdf,accepted,5,,,picture,pdf,0.005669
+applications/APP00001/document (6).pdf,review,,unsure,critical_hint,picture,pdf,0.006185
+applications/APP00027/document (1).pdf,review,,unsure,disagree,text,pdf,0.000060
+scans/2019-12-16/batch_43/SCN_1067.jpg,review,,unsure,no_sign,picture,jpg,0.003263
+applications/APP00049/doc_07591.pdf,review,,unsure,no_sign,picture,pdf,0.007000
+applications/APP00007/WhatsApp Image 2019-11-18 at 14.04.27.jpeg,review,,unsure,below_cutoff,picture,jpg,0.003936
+applications/APP00006/doc_00957.pdf,accepted,15,,,text,pdf,0.000057
+applications/APP00037/aba38d4e.pdf,review,,unsure,below_cutoff,picture,pdf,0.004162
+scans/2024-08-16/batch_10/SCN_3487.pdf,accepted,15,,,text,pdf,0.000085
+applications/APP00001/b81a54dc.pdf,review,,unsure,no_sign,text,pdf,0.000048
+scans/2023-11-08/batch_37/SCN_5517.pdf,review,,unsure,below_cutoff,text,pdf,0.000059
+uploads/2024/07/scan0189.pdf,review,,unsure,no_sign,picture,pdf,0.001895
+scans/2022-11-03/batch_32/SCN_1627.pdf,review,,unsure,no_sign,picture,pdf,0.001783
+uploads/2019/01/b5f2f1b7.pdf,review,,locked,,cannot_open,pdf,0.000108
+scans/2019-04-18/batch_51/SCN_3689.pdf,accepted,3,,,picture,pdf,0.004415
+applications/APP00054/scan6704.pdf,accepted,8,,,picture,pdf,0.009448
+applications/APP00024/1cba53fe.jpg,review,,unsure,no_sign,picture,jpg,0.003637
+scans/2019-04-18/batch_51/SCN_3190.pdf,accepted,6,,,picture,pdf,0.005607
+applications/APP00013/doc_01301.pdf,accepted,10,,,picture,pdf,0.006944
+uploads/2023/07/IMG_8278.jpg,review,,unsure,no_sign,picture,jpg,0.001908
+applications/APP00036/WhatsApp Image 2023-11-23 at 14.16.59.jpeg,review,,not_on_list,,picture,jpg,0.003598
+scans/2021-04-28/batch_39/SCN_5277.jpg,review,,unsure,disagree,picture,jpg,0.004071
+applications/APP00027/WhatsApp Image 2025-06-04 at 17.40.56.jpeg,review,,unsure,below_cutoff,picture,jpg,0.004268
+applications/APP00049/WhatsApp Image 2019-05-19 at 12.39.15.jpeg,review,,unsure,no_sign,text,pdf,0.000087
+applications/APP00049/WhatsApp Image 2019-05-19 at 12.34.36.jpeg,review,,unsure,no_sign,picture,jpg,0.005782
+scans/2022-02-08/batch_27/SCN_3405.pdf,accepted,14,,,picture,pdf,0.005764
+uploads/2024/05/2de4dd19.pdf,accepted,5,,,picture,pdf,0.005835
+uploads/2022/08/9e6860f7.pdf,review,,locked,,cannot_open,pdf,0.000123
+uploads/2024/05/doc_07332.eml,accepted,15,,,text,eml,0.000107
+uploads/2024/11/1a3eee44.jpg,review,,id_document,passport,picture,jpg,0.003869
+applications/APP00036/document (4).pdf,review,,unsure,no_sign,picture,pdf,0.004396
+uploads/2024/05/doc_07920.pdf,accepted,15,,,text,pdf,0.000092
+applications/APP00033/scan9128.pdf,accepted,7,,,picture,pdf,0.006317
+applications/APP00049/IMG_0832.jpg,accepted,13,,,picture,jpg,0.004232
+uploads/2022/08/WhatsApp Image 2022-08-08 at 12.22.29.jpeg,review,,unsure,no_sign,picture,jpg,0.001180
+applications/APP00056/95b32beb.jpg,review,,unsure,no_sign,picture,jpg,0.003468
+uploads/2019/01/WhatsApp Image 2019-01-22 at 17.26.22.jpeg,review,,unsure,below_cutoff,picture,jpg,0.004101
+scans/2022-10-29/batch_34/SCN_4526.pdf,accepted,5,,,picture,pdf,0.005783
+applications/APP00010/document (5).pdf,accepted,6,,,picture,pdf,0.005780
+applications/APP00041/doc_07176.pdf,accepted,3,,,picture,pdf,0.004920
+applications/APP00022/WhatsApp Image 2022-05-27 at 00.49.03.jpeg,review,,unsure,below_cutoff,picture,jpg,0.003241
+applications/APP00053/document (9).pdf,accepted,8,,,picture,pdf,0.008498
+applications/APP00040/scan8114.eml,review,,several_parts,,picture,eml,0.004318
+applications/APP00051/document (5).pdf,review,,unsure,below_cutoff,picture,pdf,0.005446
+scans/2021-04-28/batch_39/SCN_1267.pdf,accepted,5,,,picture,pdf,0.004780
+uploads/2024/11/4c0cd26c.pdf,accepted,8,,,text,pdf,0.000089
+applications/APP00051/67826c87.jpg,review,,unsure,disagree,picture,jpg,0.003913
+scans/2025-10-02/batch_10/SCN_6503.pdf,accepted,13,,,picture,pdf,0.005681
+applications/APP00028/IMG_5207.jpg,review,,unsure,below_cutoff,picture,jpg,0.003819
+scans/2019-12-16/batch_43/SCN_9341.pdf,review,,unsure,no_sign,text,pdf,0.000047
+applications/APP00036/84cf10d5.jpg,review,,unsure,below_cutoff,picture,jpg,0.004585
+applications/APP00006/IMG_5768.jpg,accepted,13,,,text,pdf,0.000062
+scans/2021-04-28/batch_39/SCN_8576.eml,accepted,9,,,text,eml,0.000065
+applications/APP00053/document (7).pdf,review,,unsure,no_sign,picture,pdf,0.003911
+applications/APP00004/scan8966.pdf,accepted,6,,,picture,pdf,0.005627
+applications/APP00044/098ce982.pdf,review,,unsure,below_cutoff,picture,pdf,0.004872
+scans/2022-02-08/batch_27/SCN_7917.pdf,accepted,15,,,text,pdf,0.000083
+applications/APP00007/WhatsApp Image 2019-11-18 at 13.52.49.jpeg,review,,unsure,no_sign,picture,jpg,0.002906
+applications/APP00022/scan8571.pdf,accepted,2,,,picture,pdf,0.006784
+scans/2024-08-16/batch_10/SCN_5004.pdf,accepted,1,,,text,pdf,0.000131
+scans/2025-10-02/batch_10/SCN_3862.jpg,review,,unsure,no_sign,picture,jpg,0.003595
+applications/APP00051/doc_00422.pdf,review,,unsure,below_cutoff,picture,pdf,0.004531
+scans/2019-12-16/batch_43/SCN_9824.pdf,accepted,15,,,picture,pdf,0.008455
+applications/APP00008/scan2490.pdf,review,,unsure,below_cutoff,picture,pdf,0.005443
+scans/2025-03-29/batch_36/SCN_8249.pdf,review,,unsure,no_sign,text,pdf,0.000046
+uploads/2019/01/scan7896.pdf,review,,unsure,below_cutoff,picture,pdf,0.005530
+applications/APP00044/doc_00636.pdf,review,,damaged,,cannot_open,pdf,0.000069
+applications/APP00033/doc_03410.eml,review,,id_document,aadhaar,text,eml,0.000074
+applications/APP00041/de8f9f0e.jpg,accepted,8,,,picture,jpg,0.006819
+applications/APP00040/IMG_2836.jpg,review,,id_document,aadhaar,picture,jpg,0.003929
+uploads/2024/07/Screenshot_20240702-060115.png,review,,id_document,aadhaar,picture,png,0.003590
+uploads/2024/07/77fdc33d.jpg,accepted,11,,,picture,jpg,0.004082
+applications/APP00014/scan8009.pdf,accepted,9,,,text,pdf,0.000047
+scans/2024-08-16/batch_10/SCN_5899.jpg,review,,unsure,no_sign,picture,jpg,0.001417
+uploads/2023/07/69ab3eda.pdf,review,,unsure,no_sign,text,pdf,0.000048
+scans/2025-03-29/batch_36/SCN_8848.pdf,review,,unsure,below_cutoff,picture,pdf,0.005325
+applications/APP00034/doc_02383.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00042/document (8).pdf,review,,damaged,,cannot_open,pdf,0.000068
+applications/APP00018/14fd2e22.pdf,accepted,10,,,picture,pdf,0.006255
+applications/APP00018/image682.png,accepted,3,,,picture,png,0.005193
+scans/2022-07-15/batch_46/SCN_3481.pdf,accepted,8,,,text,pdf,0.000101
+applications/APP00037/doc_09162.eml,review,,several_parts,,text,eml,0.000087
+scans/2023-11-08/batch_37/SCN_5857.pdf,review,,not_on_list,,text,pdf,0.000053
+applications/APP00041/IMG_4938.jpg,review,,unsure,below_cutoff,picture,jpg,0.003659
+applications/APP00038/scan6912.eml,review,,several_parts,,text,eml,0.000087
+applications/APP00001/document (1).pdf,accepted,2,,,picture,pdf,0.006138
+uploads/2021/10/class12_marks.pdf,review,,unsure,disagree,text,pdf,0.000061
+uploads/2024/05/tax_invoice_0067.pdf,review,,unsure,below_cutoff,picture,pdf,0.005188
+scans/2025-09-09/batch_03/SCN_4417.pdf,accepted,1,,,picture,pdf,0.006244
+scans/2020-03-21/batch_15/SCN_6392.jpg,accepted,3,,,picture,jpg,0.004151
+applications/APP00056/doc_02088.pdf,accepted,2,,,text,pdf,0.000064
+applications/APP00010/df44c81c.eml,review,,several_parts,,text,eml,0.000088
+applications/APP00056/95d0853c.jpg,accepted,3,,,picture,jpg,0.003779
+scans/2022-07-15/batch_46/SCN_6738.pdf,accepted,8,,,text,pdf,0.000064
+scans/2025-03-13/batch_44/SCN_6626.png,review,,unsure,no_sign,picture,png,0.004912
+applications/APP00041/form16_24.jpg,accepted,2,,,picture,jpg,0.005378
+uploads/2024/11/doc_00279.pdf,review,,unsure,below_cutoff,picture,pdf,0.005379
+scans/2019-04-18/batch_51/SCN_7869.pdf,accepted,8,,,picture,pdf,0.009917
+applications/APP00027/WhatsApp Image 2025-06-04 at 17.52.02.jpeg,review,,unsure,no_sign,picture,jpg,0.001761
+scans/2025-10-02/batch_10/SCN_8728.pdf,accepted,8,,,picture,pdf,0.009060
+applications/APP00010/scan1604.pdf,review,,id_document,aadhaar,picture,pdf,0.004918
+applications/APP00022/scan3922.tif,accepted,15,,,picture,tiff,0.004892
+scans/2022-07-15/batch_46/SCN_3734.pdf,review,,unsure,no_sign,text,pdf,0.000048
+applications/APP00008/7e872cd0.pdf,review,,unsure,below_cutoff,text,pdf,0.000047
+applications/APP00007/image624.png,review,,unsure,no_sign,picture,png,0.002615
+scans/2025-10-02/batch_10/SCN_2070.pdf,accepted,15,,,text,pdf,0.000076
+uploads/2024/05/WhatsApp Image 2024-05-05 at 03.24.44.jpeg,accepted,7,,,picture,jpg,0.004505
+scans/2022-09-11/batch_59/SCN_8805.pdf,accepted,7,,,text,pdf,0.000069
+applications/APP00006/scan9977.pdf,review,,unsure,below_cutoff,picture,pdf,0.004588
+applications/APP00053/doc_02602.pdf,review,,not_on_list,,text,pdf,0.000051
+applications/APP00056/WhatsApp Image 2020-09-06 at 16.23.17.jpeg,accepted,5,,,picture,jpg,0.004282
+applications/APP00021/4d86fe5a.jpg,review,,unsure,disagree,text,pdf,0.000057
+applications/APP00004/document (7).pdf,review,,unsure,critical_hint,text,pdf,0.000057
+applications/APP00007/IMG_9681.jpg,accepted,13,,,text,pdf,0.000060
+applications/APP00022/image730.png,accepted,3,,,picture,png,0.004878
+scans/2025-03-13/batch_44/SCN_8822.pdf,accepted,5,,,picture,pdf,0.005850
+applications/APP00041/5f18f205.jpg,accepted,12,,,picture,jpg,0.005031
+scans/2020-03-21/batch_15/SCN_7699.pdf,accepted,12,,,picture,pdf,0.005555
+uploads/2024/07/doc_03652.pdf,accepted,14,,,text,pdf,0.000055
+applications/APP00049/doc_06015.pdf,review,,unsure,below_cutoff,picture,pdf,0.004637
+applications/APP00013/doc_04233.pdf,review,,locked,,cannot_open,pdf,0.000123
+scans/2020-03-21/batch_15/SCN_6185.pdf,review,,unsure,below_cutoff,picture,pdf,0.005422
+scans/2022-07-15/batch_46/SCN_7315.pdf,review,,unsure,no_sign,text,pdf,0.000049
+scans/2022-10-29/batch_34/SCN_6971.pdf,accepted,6,,,text,pdf,0.000057
+uploads/2024/05/card_apply_8773.jpg,accepted,10,,,picture,jpg,0.004967
+applications/APP00056/doc_08982.pdf,review,,unsure,below_cutoff,text,pdf,0.000047
+applications/APP00007/WhatsApp Image 2019-11-18 at 13.49.18.jpeg,review,,id_document,aadhaar,picture,jpg,0.004091
+applications/APP00016/2381c284.pdf,review,,not_on_list,,text,pdf,0.000049
+applications/APP00007/document (6).pdf,review,,unsure,no_sign,picture,pdf,0.003024
+applications/APP00021/1c4cd2f8.pdf,review,,unsure,no_sign,text,pdf,0.000047
+scans/2022-11-03/batch_32/SCN_6337.jpg,review,,id_document,driving_licence,picture,jpg,0.004805
+applications/APP00004/WhatsApp Image 2021-10-15 at 10.23.51.jpeg,accepted,5,,,text,pdf,0.000056
+applications/APP00021/IMG_5928.jpg,review,,id_document,passport,picture,jpg,0.003775
+applications/APP00042/scan6346.pdf,review,,unsure,no_sign,text,pdf,0.000046
+applications/APP00033/scan5060.eml,review,,several_parts,,text,eml,0.000089
+applications/APP00054/IMG_1672.jpg,review,,unsure,below_cutoff,picture,jpg,0.003979
+applications/APP00051/salary_certificate.pdf,accepted,2,,,picture,pdf,0.006039
+applications/APP00021/document (9).pdf,accepted,8,,,text,pdf,0.000083
+applications/APP00007/image580.png,accepted,3,,,picture,png,0.004378
+applications/APP00023/IMG_4908.jpg,review,,unsure,no_sign,picture,jpg,0.002126
+uploads/2019/01/7ae0b763.pdf,accepted,4,,,text,pdf,0.000059
+uploads/2022/08/doc_04192.eml,review,,id_document,passport,text,eml,0.000063
+applications/APP00054/0f3ab9fa.pdf,accepted,5,,,picture,pdf,0.005608
+applications/APP00033/8e5182b5.jpg,review,,id_document,aadhaar,picture,jpg,0.003881
+scans/2025-09-09/batch_03/SCN_1748.pdf,review,,unsure,no_sign,picture,pdf,0.005555
+applications/APP00033/scan3126.pdf,accepted,10,,,picture,pdf,0.007022
+scans/2025-10-02/batch_10/SCN_8420.pdf,accepted,15,,,text,pdf,0.000080
+applications/APP00021/WhatsApp Image 2021-01-21 at 06.38.52.jpeg,review,,unsure,no_sign,picture,jpg,0.007486
+uploads/2024/11/doc_04492.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00006/c365f369.jpg,accepted,9,,,picture,jpg,0.003660
+applications/APP00021/doc_00124.pdf,accepted,15,,,text,pdf,0.000082
+applications/APP00021/641cbd32.jpg,review,,unsure,below_cutoff,picture,jpg,0.004305
+scans/2020-03-21/batch_15/SCN_3525.pdf,accepted,12,,,text,pdf,0.000056
+scans/2025-10-30/batch_44/SCN_8451.jpg,review,,unsure,no_sign,picture,jpg,0.003474
+applications/APP00016/doc_05120.pdf,review,,not_on_list,,picture,pdf,0.005606
+applications/APP00008/property_photo_7495.pdf,accepted,10,,,picture,pdf,0.006331
+applications/APP00051/25913408.pdf,review,,unsure,disagree,text,pdf,0.000049
+applications/APP00049/doc_08267.pdf,accepted,10,,,text,pdf,0.000071
+applications/APP00022/IMG_9023.jpg,review,,not_on_list,,picture,jpg,0.004495
+applications/APP00056/8c12481c.pdf,review,,locked,,cannot_open,pdf,0.000114
+applications/APP00023/document (1).pdf,review,,unsure,no_sign,picture,pdf,0.007016
+applications/APP00027/doc_02291.pdf,review,,unsure,below_cutoff,picture,pdf,0.005627
+uploads/2024/07/mortgage_3660.pdf,accepted,8,,,picture,pdf,0.006035
+scans/2019-04-18/batch_51/SCN_4097.png,review,,unsure,below_cutoff,picture,png,0.003870
+uploads/2021/10/Screenshot_20211030-211518.png,review,,id_document,driving_licence,picture,png,0.004167
+applications/APP00040/doc_00102.pdf,review,,unsure,below_cutoff,text,pdf,0.000051
+applications/APP00041/doc_03888.pdf,review,,unsure,below_cutoff,text,pdf,0.000053
+scans/2021-04-28/batch_39/SCN_6044.jpg,accepted,15,,,picture,jpg,0.006156
+applications/APP00042/WhatsApp Image 2022-10-11 at 08.54.26.jpeg,accepted,1,,,picture,jpg,0.005977
+uploads/2024/07/scan0947.pdf,accepted,13,,,text,pdf,0.000052
+applications/APP00023/09dab7b3.pdf,review,,damaged,,cannot_open,pdf,0.000063
+scans/2022-10-29/batch_34/SCN_8442.pdf,accepted,5,,,picture,pdf,0.004665
+scans/2022-07-15/batch_46/SCN_6931.pdf,accepted,13,,,picture,pdf,0.005719
+applications/APP00060/document (1).pdf,review,,unsure,below_cutoff,picture,pdf,0.005202
+applications/APP00023/scan7808.pdf,review,,unsure,no_sign,text,pdf,0.000049
+applications/APP00033/659272dc.jpg,review,,id_document,aadhaar,picture,jpg,0.004196
+applications/APP00038/doc_09918.pdf,review,,unsure,no_sign,picture,pdf,0.006138
+applications/APP00034/Screenshot_20210604-064808.png,review,,unsure,below_cutoff,picture,png,0.004863
+scans/2025-12-03/batch_39/SCN_5300.pdf,review,,locked,,cannot_open,pdf,0.000114
+applications/APP00016/7f917646.pdf,accepted,13,,,text,pdf,0.000105
+uploads/2024/05/663fad05.pdf,review,,id_document,driving_licence,picture,pdf,0.004409
+uploads/2024/05/IMG_0363.jpg,review,,id_document,aadhaar,picture,jpg,0.003403
+applications/APP00028/doc_04336.pdf,accepted,5,,,picture,pdf,0.005827
+applications/APP00007/scan1608.pdf,review,,unsure,no_sign,picture,pdf,0.008780
+scans/2024-12-26/batch_43/SCN_0085.pdf,review,,unsure,no_sign,text,pdf,0.000047
+applications/APP00036/scan8328.pdf,review,,unsure,no_sign,picture,pdf,0.004420
+scans/2019-04-18/batch_51/SCN_8899.pdf,accepted,8,,,text,pdf,0.000092
+applications/APP00018/document (7).eml,review,,several_parts,,text,eml,0.000080
+applications/APP00010/document (1).pdf,accepted,12,,,picture,pdf,0.006089
+applications/APP00027/366bb60f.pdf,review,,not_on_list,,text,pdf,0.000047
+scans/2022-02-08/batch_27/SCN_2800.pdf,review,,unsure,below_cutoff,text,pdf,0.000051
+applications/APP00044/WhatsApp Image 2024-08-25 at 08.46.03.jpeg,accepted,8,,,picture,jpg,0.008559
+uploads/2024/07/IMG_9740.jpg,review,,unsure,no_sign,picture,jpg,0.001275
+scans/2019-11-30/batch_54/SCN_0740.pdf,accepted,5,,,picture,pdf,0.004490
+scans/2025-03-29/batch_36/SCN_9065.pdf,review,,unsure,below_cutoff,text,pdf,0.000052
+uploads/2025/05/19aaf9a2.jpg,review,,unsure,no_sign,picture,jpg,0.001155
+uploads/2024/07/scan6559.pdf,review,,unsure,no_sign,text,pdf,0.000047
+applications/APP00007/WhatsApp Image 2019-11-18 at 14.08.36.jpeg,review,,unsure,no_sign,picture,jpg,0.001144
+applications/APP00022/scan8182.pdf,review,,unsure,no_sign,picture,pdf,0.004890
+uploads/2023/07/scan3855.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00028/93b3cb34.jpg,review,,id_document,aadhaar,picture,jpg,0.003945
+uploads/2021/10/image878.png,review,,unsure,below_cutoff,picture,png,0.004729
+scans/2025-03-13/batch_44/SCN_8569.pdf,accepted,8,,,picture,pdf,0.009222
+uploads/2022/08/15cfe17c.pdf,accepted,8,,,text,pdf,0.000120
+applications/APP00036/481b6d47.pdf,review,,unsure,no_sign,picture,pdf,0.005097
+scans/2024-12-26/batch_43/SCN_8514.tif,review,,unsure,no_sign,picture,tiff,0.003151
+uploads/2019/01/scan4224.pdf,accepted,11,,,text,pdf,0.000051
+applications/APP00060/IMG_8994.jpg,review,,unsure,disagree,picture,jpg,0.004032
+uploads/2023/07/MODT_0218.pdf,review,,unsure,no_sign,text,pdf,0.000064
+uploads/2024/11/WhatsApp Image 2024-11-28 at 04.24.45.jpeg,review,,unsure,below_cutoff,text,pdf,0.000070
+applications/APP00051/IMG_5899.jpg,accepted,3,,,picture,jpg,0.004608
+scans/2025-12-03/batch_39/SCN_4087.pdf,accepted,2,,,picture,pdf,0.006183
+applications/APP00039/74ce3ac4.jpg,review,,unsure,no_sign,picture,jpg,0.006085
+applications/APP00038/bfe302bc.pdf,review,,unsure,no_sign,text,pdf,0.000046
+scans/2024-12-26/batch_43/SCN_9124.pdf,review,,not_on_list,,picture,pdf,0.004220
+applications/APP00051/document (4).eml,review,,several_parts,,text,eml,0.000088
+scans/2022-09-11/batch_59/SCN_4010.jpg,review,,unsure,below_cutoff,picture,jpg,0.004481
+applications/APP00038/doc_07566.pdf,accepted,14,,,picture,pdf,0.005624
+applications/APP00041/scan3682.pdf,review,,unsure,no_sign,picture,pdf,0.003664
+scans/2024-12-26/batch_43/SCN_5830.pdf,review,,unsure,no_sign,picture,pdf,0.004090
+scans/2019-12-16/batch_43/SCN_1337.pdf,review,,id_document,aadhaar,picture,pdf,0.004274
+scans/2025-03-29/batch_36/SCN_6985.pdf,review,,unsure,below_cutoff,picture,pdf,0.004500
+uploads/2024/07/scan1582.pdf,accepted,15,,,text,pdf,0.000084
+applications/APP00007/IMG_3465.jpg,review,,id_document,aadhaar,picture,jpg,0.004086
+scans/2025-10-30/batch_44/SCN_8711.pdf,review,,locked,,cannot_open,pdf,0.000123
+applications/APP00040/document (7).eml,review,,unsure,no_sign,text,eml,0.000065
+applications/APP00036/Screenshot_20231123-141326.png,review,,unsure,no_sign,picture,png,0.003634
+applications/APP00038/a921adc3.jpg,accepted,11,,,picture,jpg,0.003923
+uploads/2024/07/scan2164.pdf,review,,unsure,below_cutoff,text,pdf,0.000046
+applications/APP00006/doc_00624.pdf,review,,unsure,below_cutoff,picture,pdf,0.005288
+applications/APP00021/document (5).pdf,review,,unsure,no_sign,picture,pdf,0.006448
+applications/APP00013/scan8376.pdf,accepted,11,,,text,pdf,0.000048
+applications/APP00018/document (4).pdf,review,,unsure,no_sign,picture,pdf,0.004437
+applications/APP00007/5a7a7a56.jpg,accepted,3,,,picture,jpg,0.004363
+applications/APP00040/doc_05666.pdf,review,,not_on_list,,picture,pdf,0.006177
+applications/APP00008/doc_09053.pdf,review,,unsure,below_cutoff,text,pdf,0.000051
+scans/2022-07-15/batch_46/SCN_6115.jpg,accepted,15,,,picture,jpg,0.006327
+uploads/2025/05/doc_02376.pdf,review,,not_on_list,,text,pdf,0.000048
+scans/2024-08-16/batch_10/SCN_5183.pdf,review,,unsure,critical_hint,picture,pdf,0.005975
+applications/APP00038/document (8).pdf,accepted,2,,,picture,pdf,0.006185
+applications/APP00049/document (6).pdf,accepted,2,,,picture,pdf,0.006948
+scans/2025-03-29/batch_36/SCN_3638.jpg,accepted,8,,,picture,jpg,0.005756
+applications/APP00056/doc_05760.pdf,review,,locked,,cannot_open,pdf,0.000111
+scans/2025-10-30/batch_44/SCN_8233.jpg,review,,unsure,below_cutoff,text,pdf,0.000059
+scans/2022-02-08/batch_27/SCN_0744.jpg,accepted,14,,,picture,jpg,0.005791
+scans/2019-04-18/batch_51/SCN_9837.pdf,review,,unsure,no_sign,text,pdf,0.000046
+applications/APP00042/4dd86334.pdf,accepted,14,,,picture,pdf,0.005847
+scans/2024-12-26/batch_43/SCN_0537.pdf,review,,unsure,no_sign,text,pdf,0.000047
+scans/2024-12-26/batch_43/SCN_7867.pdf,review,,unsure,below_cutoff,picture,pdf,0.004252
+uploads/2024/11/scan7249.pdf,review,,unsure,no_sign,text,pdf,0.000050
+applications/APP00010/document (9).pdf,review,,unsure,no_sign,picture,pdf,0.004674
+applications/APP00001/doc_04557.pdf,review,,not_on_list,,text,pdf,0.000050
+applications/APP00041/scan6246.pdf,review,,unsure,no_sign,text,pdf,0.000049
+scans/2023-11-08/batch_37/SCN_7228.pdf,accepted,13,,,text,pdf,0.000107
+applications/APP00034/doc_09227.pdf,review,,unsure,no_sign,picture,pdf,0.004362
+applications/APP00004/doc_08537.pdf,review,,unsure,below_cutoff,picture,pdf,0.005718
+applications/APP00038/doc_06384.pdf,accepted,15,,,text,pdf,0.000079
+applications/APP00038/image637.png,accepted,5,,,picture,png,0.003082
+scans/2019-12-16/batch_43/SCN_8045.jpg,review,,id_document,passport,picture,jpg,0.002246
+applications/APP00039/30a98433.jpg,review,,unsure,no_sign,picture,jpg,0.001377
+uploads/2021/10/passport_copy.pdf,review,,id_document,passport,picture,pdf,0.004921
+scans/2025-03-29/batch_36/SCN_4823.pdf,review,,not_on_list,,text,pdf,0.000049
+applications/APP00033/image873.png,review,,id_document,aadhaar,picture,png,0.003875
+applications/APP00038/document (1).pdf,review,,unsure,no_sign,picture,pdf,0.004738
+applications/APP00041/WhatsApp Image 2024-10-15 at 16.36.18.jpeg,review,,unsure,no_sign,picture,jpg,0.003386
+applications/APP00049/70502fdc.pdf,accepted,15,,,text,pdf,0.000082
+applications/APP00036/doc_07513.eml,review,,several_parts,,text,eml,0.000084
+applications/APP00024/document (1).pdf,review,,unsure,below_cutoff,picture,pdf,0.005461
+scans/2025-09-09/batch_03/SCN_0545.jpg,review,,unsure,no_sign,text,pdf,0.000047
+applications/APP00007/684a772b.pdf,review,,unsure,below_cutoff,text,pdf,0.000045
+scans/2019-11-30/batch_54/SCN_1702.pdf,review,,unsure,below_cutoff,picture,pdf,0.005506
+applications/APP00033/image640.png,review,,unsure,below_cutoff,picture,png,0.003506
+applications/APP00040/3b606a15.pdf,review,,unsure,below_cutoff,picture,pdf,0.002676
+scans/2022-10-29/batch_34/SCN_3497.pdf,review,,unsure,no_sign,picture,pdf,0.008672
+scans/2025-03-13/batch_44/SCN_6452.pdf,accepted,5,,,picture,pdf,0.004710
+applications/APP00041/cd7bbf12.pdf,review,,unsure,no_sign,picture,pdf,0.003943
+applications/APP00056/452de673.pdf,review,,id_document,driving_licence,text,pdf,0.000048
+applications/APP00018/a2571a6f.jpg,review,,unsure,no_sign,picture,jpg,0.001162
+applications/APP00038/IMG_6725.jpg,accepted,5,,,picture,jpg,0.003616
+uploads/2024/05/2e1d2b5e.eml,review,,unsure,no_sign,text,eml,0.000086
+scans/2019-12-16/batch_43/SCN_3768.pdf,review,,unsure,below_cutoff,text,pdf,0.000050
+scans/2025-03-29/batch_36/SCN_8936.pdf,accepted,8,,,text,pdf,0.000097
+scans/2025-10-30/batch_44/SCN_5399.pdf,accepted,5,,,picture,pdf,0.005639
+applications/APP00014/image226.png,review,,id_document,driving_licence,picture,png,0.004260
+scans/2022-10-29/batch_34/SCN_2456.pdf,review,,unsure,no_sign,text,pdf,0.000049
+uploads/2021/10/doc_02471.pdf,review,,unsure,no_sign,picture,pdf,0.004738
+uploads/2024/11/document (3).pdf,accepted,15,,,picture,pdf,0.008355
+applications/APP00054/IMG_4713.jpg,accepted,8,,,picture,jpg,0.005960
+uploads/2024/05/scan4525.pdf,review,,locked,,cannot_open,pdf,0.000129
+scans/2022-07-15/batch_46/SCN_7345.eml,review,,several_parts,,text,eml,0.000096
+applications/APP00044/d52c6bce.pdf,review,,unsure,no_sign,picture,pdf,0.004728
+uploads/2024/11/scan6508.pdf,accepted,15,,,picture,pdf,0.005257
+scans/2022-02-08/batch_27/SCN_6095.pdf,review,,unsure,no_sign,text,pdf,0.000047
+applications/APP00001/scan4765.pdf,accepted,7,,,picture,pdf,0.006085
+applications/APP00004/document (3).pdf,review,,unsure,no_sign,text,pdf,0.000048
+applications/APP00010/IMG_2946.jpg,accepted,2,,,picture,jpg,0.004855
+scans/2019-11-30/batch_54/SCN_4561.pdf,review,,unsure,no_sign,text,pdf,0.000049
+applications/APP00040/Screenshot_20220827-200820.png,accepted,3,,,picture,png,0.004286
+uploads/2022/08/Screenshot_20220808-122419.png,review,,id_document,passport,picture,png,0.003511
+applications/APP00024/doc_02147.pdf,accepted,8,,,text,pdf,0.000090
+applications/APP00044/document (5).pdf,review,,unsure,no_sign,picture,pdf,0.003671
+applications/APP00037/a876fc1f.pdf,review,,unsure,no_sign,picture,pdf,0.004592
+scans/2023-11-08/batch_37/SCN_7289.pdf,accepted,8,,,text,pdf,0.000091
+scans/2019-11-30/batch_54/SCN_1455.pdf,accepted,15,,,text,pdf,0.000084
+applications/APP00041/scan6886.pdf,accepted,2,,,text,pdf,0.000062
+uploads/2023/07/doc_07978.pdf,review,,unsure,below_cutoff,text,pdf,0.000059
+applications/APP00044/document (2).pdf,accepted,7,,,text,pdf,0.000052
+scans/2019-04-18/batch_51/SCN_0968.pdf,review,,unsure,below_cutoff,picture,pdf,0.004286
+uploads/2024/07/WhatsApp Image 2024-07-02 at 05.52.30.jpeg,review,,unsure,no_sign,picture,jpg,0.001175
+applications/APP00041/doc_01737.pdf,accepted,5,,,picture,pdf,0.004770
+applications/APP00010/ebba2f5e.pdf,review,,unsure,below_cutoff,picture,pdf,0.004608
+scans/2022-10-29/batch_34/SCN_6196.pdf,accepted,5,,,picture,pdf,0.006141
+applications/APP00010/IMG_2070.jpg,accepted,9,,,text,pdf,0.000044
+scans/2024-08-16/batch_10/SCN_8520.pdf,review,,unsure,no_sign,picture,pdf,0.004478
+applications/APP00010/scan8974.pdf,review,,unsure,disagree,picture,pdf,0.006069
+applications/APP00053/doc_02071.pdf,accepted,14,,,picture,pdf,0.004972
+scans/2022-02-08/batch_27/SCN_3400.pdf,review,,unsure,no_sign,picture,pdf,0.005214
+applications/APP00054/7f28aa4b.jpg,review,,id_document,passport,picture,jpg,0.003695
+applications/APP00028/scan3176.pdf,review,,unsure,no_sign,picture,pdf,0.005348
+uploads/2024/11/2208944c.pdf,review,,unsure,below_cutoff,text,pdf,0.000048
+applications/APP00028/doc_00287.pdf,accepted,7,,,text,pdf,0.000056
+applications/APP00053/cf101ce7.pdf,review,,damaged,,cannot_open,pdf,0.000064
+uploads/2025/05/8d8adaae.pdf,review,,id_document,driving_licence,picture,pdf,0.004371
+applications/APP00007/image467.png,review,,unsure,no_sign,picture,png,0.003576
+scans/2025-12-03/batch_39/SCN_5198.pdf,accepted,8,,,picture,pdf,0.007338
+applications/APP00044/5931452d.jpg,accepted,8,,,picture,jpg,0.006972
+uploads/2023/07/document (5).pdf,review,,unsure,no_sign,picture,pdf,0.004483
+applications/APP00034/WhatsApp Image 2021-06-04 at 06.54.11.jpeg,accepted,7,,,picture,jpg,0.004463
+applications/APP00013/image530.png,review,,unsure,below_cutoff,picture,png,0.004877
+scans/2021-04-28/batch_39/SCN_3351.jpg,review,,unsure,below_cutoff,picture,jpg,0.001967
+applications/APP00037/doc_01199.pdf,accepted,15,,,picture,pdf,0.007006
+applications/APP00014/WhatsApp Image 2023-03-17 at 23.53.10.jpeg,review,,unsure,below_cutoff,picture,jpg,0.003151
+applications/APP00054/a8bd4bf7.pdf,review,,unsure,no_sign,text,pdf,0.000047
+scans/2023-11-08/batch_37/SCN_1093.pdf,accepted,5,,,picture,pdf,0.005861
+scans/2025-12-03/batch_39/SCN_9935.tif,accepted,5,,,picture,tiff,0.003774
+applications/APP00027/document (7).pdf,accepted,13,,,text,pdf,0.000052
+scans/2022-02-08/batch_27/SCN_9106.pdf,accepted,1,,,text,pdf,0.000111
+uploads/2024/05/scan5435.eml,review,,several_parts,,text,eml,0.000077
+applications/APP00049/5d51fb88.jpg,review,,not_on_list,,picture,jpg,0.003772
+scans/2019-11-30/batch_54/SCN_7575.pdf,accepted,13,,,text,pdf,0.000096
+applications/APP00007/document (7).pdf,review,,unsure,no_sign,picture,pdf,0.005875
+applications/APP00044/Screenshot_20240825-090122.png,accepted,3,,,picture,png,0.004243
+applications/APP00060/document (6).zip,review,,unsupported,,cannot_open,zip,0.000033
+scans/2022-09-11/batch_59/SCN_7934.pdf,review,,unsure,no_sign,text,pdf,0.000067
+applications/APP00044/doc_01487.pdf,review,,locked,,cannot_open,pdf,0.000113
+scans/2022-02-08/batch_27/SCN_0534.pdf,accepted,8,,,picture,pdf,0.008640
+scans/2022-11-03/batch_32/SCN_2993.tif,accepted,12,,,picture,tiff,0.003079
+uploads/2024/07/11d61f80.pdf,accepted,8,,,text,pdf,0.000091
+scans/2019-12-16/batch_43/SCN_0032.pdf,review,,unsure,disagree,text,pdf,0.000048
+applications/APP00041/scan6495.pdf,review,,damaged,,cannot_open,pdf,0.000061
+scans/2021-04-28/batch_39/SCN_6030.jpg,review,,unsure,below_cutoff,picture,jpg,0.004418
+scans/2024-08-16/batch_10/SCN_8557.png,review,,id_document,aadhaar,picture,png,0.003499
+applications/APP00037/doc_08404.pdf,review,,unsure,below_cutoff,text,pdf,0.000055
+uploads/2025/05/house.jpg,review,,unsure,no_sign,picture,jpg,0.002735
+uploads/2019/01/scan1961.pdf,accepted,12,,,text,pdf,0.000050
+applications/APP00014/64ad8795.pdf,review,,id_document,aadhaar,picture,pdf,0.005039
+applications/APP00037/IMG_5524.jpg,review,,unsure,no_sign,picture,jpg,0.003549
+applications/APP00016/doc_02284.pdf,review,,not_on_list,,picture,pdf,0.005366
+applications/APP00008/class12_marks.pdf,review,,unsure,below_cutoff,text,pdf,0.000051
+uploads/2024/11/doc_04226.pdf,review,,not_on_list,,picture,pdf,0.004206
+applications/APP00007/document (2).pdf,accepted,15,,,text,pdf,0.000080
+scans/2025-09-09/batch_03/SCN_9319.pdf,review,,unsure,no_sign,picture,pdf,0.004039
+scans/2022-07-15/batch_46/SCN_9766.pdf,review,,unsure,below_cutoff,picture,pdf,0.005468
+applications/APP00024/doc_01118.pdf,review,,unsure,no_sign,text,pdf,0.000049
+scans/2024-08-16/batch_10/SCN_0656.pdf,accepted,5,,,picture,pdf,0.004646
+scans/2022-07-15/batch_46/SCN_3589.pdf,accepted,8,,,picture,pdf,0.009067
+scans/2019-04-18/batch_51/SCN_1272.pdf,accepted,8,,,picture,pdf,0.006527
+scans/2022-11-03/batch_32/SCN_5985.pdf,review,,unsure,no_sign,text,pdf,0.000049
+applications/APP00024/Screenshot_20190515-022503.png,review,,unsure,no_sign,picture,png,0.003875
+scans/2022-07-15/batch_46/SCN_9982.pdf,accepted,8,,,picture,pdf,0.005907
+applications/APP00041/scan1658.pdf,accepted,2,,,picture,pdf,0.006195
+applications/APP00051/712637c3.pdf,review,,unsure,below_cutoff,text,pdf,0.000046
+uploads/2024/07/6d2d8722.jpg,accepted,15,,,picture,jpg,0.004506
+uploads/2019/01/WhatsApp Image 2019-01-22 at 17.20.56.jpeg,review,,id_document,driving_licence,picture,jpg,0.003029
+applications/APP00037/WhatsApp Image 2024-09-15 at 00.22.01.jpeg,review,,unsure,below_cutoff,picture,jpg,0.004318
+applications/APP00021/f483ebfa.pdf,review,,unsure,below_cutoff,picture,pdf,0.004350
+uploads/2025/05/hsc_marksheet.pdf,accepted,12,,,text,pdf,0.000049
+scans/2025-12-03/batch_39/SCN_6867.jpg,review,,unsure,below_cutoff,picture,jpg,0.003307
+uploads/2023/07/scan7449.pdf,review,,unsure,no_sign,picture,pdf,0.003486
+applications/APP00006/154e5466.pdf,accepted,14,,,picture,pdf,0.005606
+uploads/2025/05/Screenshot_20250502-174529.png,review,,unsure,no_sign,picture,png,0.003421
+applications/APP00024/document (5).pdf,review,,not_on_list,,text,pdf,0.000048
+scans/2022-10-29/batch_34/SCN_5012.eml,review,,unsure,critical_hint,text,eml,0.000074
+applications/APP00028/image120.png,review,,unsure,no_sign,picture,png,0.004347
+applications/APP00036/WhatsApp Image 2023-11-23 at 14.03.54.jpeg,review,,id_document,passport,picture,jpg,0.003791
+uploads/2022/08/Screenshot_20220808-122131.png,review,,unsure,below_cutoff,picture,png,0.003300
+applications/APP00037/doc_06764.pdf,review,,unsure,no_sign,text,pdf,0.000047
+applications/APP00027/scan5496.pdf,review,,damaged,,cannot_open,pdf,0.000059
+scans/2022-11-03/batch_32/SCN_8628.pdf,review,,locked,,cannot_open,pdf,0.000110
+applications/APP00044/scan7194.pdf,review,,unsure,below_cutoff,text,pdf,0.000052
+scans/2022-11-03/batch_32/SCN_1897.jpg,review,,id_document,passport,picture,jpg,0.003786
+uploads/2024/11/92fe3bf4.jpg,accepted,15,,,picture,jpg,0.006734
+applications/APP00051/scan2500.eml,review,,several_parts,,text,eml,0.000077
+applications/APP00023/document (3).pdf,accepted,10,,,text,pdf,0.000061
+applications/APP00053/document (6).pdf,accepted,7,,,text,pdf,0.000071
+applications/APP00038/efe56212.pdf,review,,unsure,disagree,picture,pdf,0.007695
+applications/APP00013/scan3347.tif,review,,unsure,no_sign,picture,tiff,0.004031
+applications/APP00041/document (2).pdf,accepted,1,,,picture,jpg,0.005955
+applications/APP00006/scan8145.pdf,review,,id_document,passport,text,pdf,0.000051
+applications/APP00022/IMG_6167.jpg,review,,unsure,no_sign,picture,jpg,0.001563
+uploads/2024/05/doc_00617.pdf,review,,unsure,below_cutoff,picture,pdf,0.004641
+uploads/2024/05/scan2909.pdf,review,,unsure,no_sign,text,pdf,0.000047
+uploads/2021/10/Form 16.pdf,accepted,6,,,picture,pdf,0.005537
+scans/2023-11-08/batch_37/SCN_8638.jpg,review,,unsure,no_sign,picture,jpg,0.002791
+applications/APP00023/9d0ebdce.pdf,accepted,5,,,picture,pdf,0.005122
+scans/2022-09-11/batch_59/SCN_0298.pdf,review,,unsure,no_sign,picture,pdf,0.004807
+applications/APP00038/scan8313.pdf,review,,damaged,,cannot_open,pdf,0.000078
+uploads/2022/08/scan4834.pdf,review,,unsure,no_sign,picture,pdf,0.004463
+scans/2025-03-13/batch_44/SCN_3154.pdf,accepted,8,,,picture,pdf,0.008236
+uploads/2024/07/document (7).pdf,accepted,15,,,picture,pdf,0.004910
+applications/APP00013/doc_09315.pdf,review,,unsure,below_cutoff,picture,pdf,0.005922
+applications/APP00042/doc_07099.pdf,review,,unsure,critical_hint,text,pdf,0.000054
+scans/2022-09-11/batch_59/SCN_5252.png,review,,unsure,no_sign,picture,png,0.003631
+scans/2022-09-11/batch_59/SCN_1845.jpg,review,,unsure,below_cutoff,picture,jpg,0.003887
+scans/2022-07-15/batch_46/SCN_0535.pdf,review,,unsure,no_sign,text,pdf,0.000048
+scans/2022-10-29/batch_34/SCN_2296.png,review,,unsure,below_cutoff,picture,png,0.003775
+applications/APP00016/document (9).pdf,review,,unsure,no_sign,picture,pdf,0.004666
+applications/APP00018/doc_02607.pdf,accepted,8,,,text,pdf,0.000090
+uploads/2021/10/scan0866.pdf,accepted,14,,,text,pdf,0.000057
+scans/2024-12-26/batch_43/SCN_8379.jpg,accepted,8,,,picture,jpg,0.007740
+uploads/2021/10/Screenshot_20211030-204832.png,review,,unsure,below_cutoff,picture,png,0.003057
+applications/APP00038/WhatsApp Image 2021-02-14 at 08.12.04.jpeg,accepted,11,,,picture,jpg,0.004543
+applications/APP00022/Screenshot_20220527-004002.png,review,,unsure,below_cutoff,picture,png,0.004829
+applications/APP00054/doc_06277.pdf,accepted,6,,,picture,pdf,0.005445
+applications/APP00033/doc_03787.pdf,accepted,5,,,picture,pdf,0.006262
+applications/APP00010/doc_09846.pdf,review,,damaged,,cannot_open,pdf,0.000065
+applications/APP00006/scan0768.eml,review,,unsure,below_cutoff,text,eml,0.000067
+applications/APP00053/doc_02296.pdf,review,,unsure,no_sign,picture,pdf,0.002334
+applications/APP00014/WhatsApp Image 2023-03-17 at 23.55.08.jpeg,review,,unsure,below_cutoff,picture,jpg,0.003298
+scans/2024-12-26/batch_43/SCN_5699.jpg,review,,unsure,no_sign,picture,jpg,0.001207
+scans/2025-10-02/batch_10/SCN_3765.pdf,review,,unsure,no_sign,picture,pdf,0.003580
+applications/APP00001/WhatsApp Image 2021-11-23 at 06.46.14.jpeg,accepted,8,,,picture,jpg,0.007382
+applications/APP00014/a8597c57.pdf,accepted,8,,,picture,pdf,0.007747
+applications/APP00008/doc_04160.pdf,review,,unsure,below_cutoff,text,pdf,0.000045
+uploads/2022/08/GST_REG06_7617.pdf,review,,unsure,below_cutoff,picture,pdf,0.004424
+applications/APP00016/0e167131.pdf,review,,locked,,cannot_open,pdf,0.000098
+applications/APP00023/9e0a6559.jpg,review,,unsure,no_sign,picture,jpg,0.002029
+scans/2021-04-28/batch_39/SCN_0135.pdf,review,,unsure,critical_hint,picture,jpg,0.004828
+applications/APP00033/doc_05954.pdf,review,,unsure,no_sign,text,pdf,0.000043
+applications/APP00010/WhatsApp Image 2023-04-01 at 10.56.11.jpeg,review,,id_document,passport,picture,jpg,0.003977
+applications/APP00027/doc_00850.pdf,accepted,10,,,text,pdf,0.000059
+uploads/2024/11/219e931d.pdf,accepted,15,,,text,pdf,0.000085
+applications/APP00060/scan0748.pdf,accepted,5,,,picture,pdf,0.004660
+scans/2022-09-11/batch_59/SCN_2399.jpg,review,,unsure,below_cutoff,picture,jpg,0.004297
+applications/APP00014/document (4).pdf,review,,damaged,,cannot_open,pdf,0.000061
+applications/APP00060/WhatsApp Image 2021-08-24 at 06.46.41.jpeg,accepted,12,,,picture,jpg,0.003976
+applications/APP00060/document (6).pdf,review,,unsure,no_sign,picture,pdf,0.004505
+uploads/2019/01/3806d13b.pdf,review,,unsure,below_cutoff,text,pdf,0.000052
+applications/APP00056/scan5495.pdf,review,,damaged,,cannot_open,pdf,0.000064
+scans/2025-03-29/batch_36/SCN_1271.pdf,review,,unsure,no_sign,picture,pdf,0.004403
+uploads/2022/08/44add789.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00008/document (7).eml,accepted,14,,,text,eml,0.000053
+scans/2023-11-08/batch_37/SCN_7423.pdf,accepted,5,,,picture,pdf,0.004522
+applications/APP00018/document (6).pdf,accepted,13,,,text,pdf,0.000109
+applications/APP00044/73847959.pdf,review,,unsure,no_sign,text,pdf,0.000053
+uploads/2024/11/b7fb4db2.pdf,accepted,15,,,text,pdf,0.000085
+applications/APP00053/mortgage_6962.jpg,accepted,14,,,picture,jpg,0.004464
+scans/2024-12-26/batch_43/SCN_4316.pdf,review,,unsure,no_sign,picture,pdf,0.008035
+uploads/2024/07/document (8).pdf,review,,id_document,passport,text,pdf,0.000056
+applications/APP00022/IMG_4694.jpg,review,,unsure,no_sign,picture,jpg,0.001134
+applications/APP00001/document (2).pdf,accepted,5,,,picture,pdf,0.006194
+applications/APP00040/document (8).pdf,review,,unsure,no_sign,text,pdf,0.000053
+applications/APP00038/scan6571.pdf,review,,unsure,no_sign,picture,pdf,0.002257
+applications/APP00027/1328f8b2.pdf,accepted,5,,,picture,pdf,0.004733
+scans/2022-09-11/batch_59/SCN_7178.pdf,review,,locked,,cannot_open,pdf,0.000123
+applications/APP00004/scan2883.pdf,review,,unsure,below_cutoff,picture,pdf,0.005589
+applications/APP00036/scan1951.pdf,accepted,8,,,text,pdf,0.000100
+applications/APP00036/passport.pdf,review,,id_document,passport,picture,pdf,0.004667
+scans/2025-10-02/batch_10/SCN_4382.pdf,accepted,8,,,picture,pdf,0.006066
+applications/APP00024/doc_05190.pdf,accepted,8,,,picture,pdf,0.006526
+applications/APP00013/WhatsApp Image 2023-02-01 at 08.07.52.jpeg,accepted,10,,,picture,jpg,0.007781
+uploads/2025/05/passport_copy.jpg,accepted,14,,,picture,jpg,0.003881
+applications/APP00036/e777ee84.pdf,review,,unsure,no_sign,picture,pdf,0.002031
+applications/APP00054/scan8386.pdf,accepted,3,,,picture,pdf,0.004197
+applications/APP00053/3b4bc64a.pdf,review,,unsure,no_sign,picture,pdf,0.003086
+scans/2019-11-30/batch_54/SCN_1906.jpg,accepted,5,,,picture,jpg,0.004719
+applications/APP00040/doc_03083.pdf,review,,unsure,below_cutoff,text,pdf,0.000050
+scans/2025-03-13/batch_44/SCN_5938.pdf,accepted,6,,,picture,pdf,0.005297
+scans/2019-12-16/batch_43/SCN_9007.jpg,review,,id_document,aadhaar,picture,jpg,0.002970
+applications/APP00021/document (1).pdf,review,,unsure,no_sign,picture,pdf,0.005830
+applications/APP00040/doc_00137.eml,review,,several_parts,,text,eml,0.000072
+scans/2025-03-13/batch_44/SCN_5011.pdf,accepted,15,,,text,pdf,0.000088
+scans/2019-04-18/batch_51/SCN_0228.pdf,accepted,15,,,text,pdf,0.000082
+uploads/2023/07/scan2302.pdf,review,,unsure,no_sign,picture,pdf,0.003492
+applications/APP00023/document (2).pdf,accepted,8,,,picture,pdf,0.005425
+applications/APP00013/1dcb324e.eml,review,,several_parts,,text,eml,0.000087
+uploads/2022/08/915349fb.eml,review,,unsure,no_sign,text,eml,0.000084
+applications/APP00056/scan3735.pdf,review,,unsure,no_sign,picture,pdf,0.004074
+applications/APP00060/document (5).pdf,accepted,13,,,picture,pdf,0.005704
+applications/APP00037/scan8311.pdf,accepted,7,,,picture,pdf,0.005941
+applications/APP00018/scan2238.tif,accepted,15,,,picture,tiff,0.006829
+uploads/2023/07/image931.png,review,,id_document,aadhaar,picture,png,0.003728
+applications/APP00034/WhatsApp Image 2021-06-04 at 07.12.55.jpeg,accepted,1,,,text,pdf,0.000079
+uploads/2024/11/ca31b9ee.pdf,review,,unsure,below_cutoff,picture,pdf,0.005445
+scans/2022-10-29/batch_34/SCN_5112.jpg,accepted,1,,,text,pdf,0.000081
+applications/APP00016/image495.png,review,,unsure,below_cutoff,picture,png,0.004843
+applications/APP00023/document (9).pdf,review,,unsure,no_sign,text,pdf,0.000051
+applications/APP00051/scan0979.tif,review,,unsure,disagree,picture,tiff,0.002218
+scans/2022-02-08/batch_27/SCN_7820.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00006/document (9).pdf,review,,unsure,below_cutoff,picture,pdf,0.005475
+applications/APP00051/872b88c0.jpg,review,,unsure,below_cutoff,picture,jpg,0.004395
+applications/APP00056/IMG_3820.jpg,review,,unsure,no_sign,picture,jpg,0.001231
+applications/APP00040/scan9902.tif,accepted,2,,,picture,tiff,0.004513
+scans/2021-04-28/batch_39/SCN_4449.pdf,review,,unsure,no_sign,picture,pdf,0.004812
+scans/2025-09-09/batch_03/SCN_6595.jpg,review,,unsure,no_sign,picture,jpg,0.003731
+applications/APP00042/765c408b.pdf,accepted,6,,,text,pdf,0.000056
+applications/APP00010/78b3b757.pdf,review,,unsure,no_sign,picture,pdf,0.001986
+applications/APP00010/IMG_2363.jpg,accepted,8,,,picture,jpg,0.007532
+scans/2022-07-15/batch_46/SCN_7103.pdf,accepted,15,,,picture,pdf,0.006744
+applications/APP00039/scan2733.pdf,accepted,13,,,text,pdf,0.000060
+applications/APP00013/scan7641.pdf,review,,unsure,below_cutoff,picture,pdf,0.005737
+applications/APP00010/doc_07859.pdf,review,,unsure,no_sign,picture,pdf,0.004488
+scans/2022-02-08/batch_27/SCN_1865.pdf,review,,unsure,below_cutoff,text,pdf,0.000053
+scans/2025-10-02/batch_10/SCN_1356.tif,review,,unsure,below_cutoff,picture,tiff,0.003099
+uploads/2024/05/hsc_marksheet.pdf,review,,unsure,below_cutoff,text,pdf,0.000046
+scans/2025-10-30/batch_44/SCN_6182.eml,review,,several_parts,,text,eml,0.000063
+applications/APP00051/doc_07389.pdf,accepted,15,,,picture,pdf,0.008554
+applications/APP00049/document (1).eml,review,,several_parts,,text,eml,0.000093
+uploads/2024/05/doc_08860.pdf,review,,unsure,no_sign,text,pdf,0.000053
+scans/2025-09-09/batch_03/SCN_1627.jpg,review,,unsure,disagree,picture,jpg,0.003965
+scans/2025-03-29/batch_36/SCN_1111.jpg,review,,unsure,below_cutoff,picture,jpg,0.004384
+applications/APP00010/scan4476.pdf,review,,id_document,aadhaar,picture,pdf,0.005134
+applications/APP00007/doc_07033.pdf,review,,unsure,below_cutoff,picture,pdf,0.005538
+scans/2019-12-16/batch_43/SCN_0760.pdf,accepted,14,,,picture,pdf,0.005664
+scans/2022-10-29/batch_34/SCN_2402.jpg,review,,unsure,no_sign,picture,jpg,0.005496
+applications/APP00022/doc_05999.pdf,review,,unsure,below_cutoff,picture,pdf,0.005684
+applications/APP00049/ffdbdfd9.jpg,review,,unsure,disagree,picture,jpg,0.003811
+applications/APP00023/IMG_7152.jpg,review,,unsure,no_sign,picture,jpg,0.001251
+uploads/2024/11/document (5).pdf,accepted,15,,,picture,pdf,0.005801
+scans/2023-11-08/batch_37/SCN_6400.pdf,review,,unsure,no_sign,picture,pdf,0.004844
+uploads/2024/07/document (4).pdf,accepted,13,,,picture,pdf,0.005556
+uploads/2025/05/document (2).pdf,accepted,4,,,picture,pdf,0.004341
+uploads/2019/01/doc_06855.pdf,review,,unsure,below_cutoff,picture,pdf,0.005350
+applications/APP00041/7f18b6e6.eml,review,,several_parts,,text,eml,0.000060
+scans/2021-04-28/batch_39/SCN_5987.pdf,review,,unsure,no_sign,text,pdf,0.000042
+applications/APP00049/scan8240.pdf,accepted,15,,,text,pdf,0.000069
+scans/2022-10-29/batch_34/SCN_5564.pdf,accepted,5,,,picture,pdf,0.004499
+scans/2024-08-16/batch_10/SCN_6207.jpg,accepted,2,,,picture,jpg,0.004575
+applications/APP00041/document (9).pdf,review,,unsure,no_sign,picture,pdf,0.005239
+scans/2025-09-09/batch_03/SCN_3304.pdf,accepted,13,,,text,pdf,0.000088
+applications/APP00013/IMG_8246.jpg,accepted,8,,,picture,jpg,0.005917
+applications/APP00037/document (4).pdf,review,,unsure,below_cutoff,text,pdf,0.000057
+applications/APP00024/mortgage_5690.pdf,accepted,8,,,text,pdf,0.000057
+applications/APP00038/5911f393.jpg,review,,unsure,no_sign,picture,jpg,0.001667
+applications/APP00041/document (5).pdf,review,,unsure,below_cutoff,text,pdf,0.000043
+applications/APP00053/doc_00087.pdf,review,,locked,,cannot_open,pdf,0.000110
+scans/2022-02-08/batch_27/SCN_0521.jpg,review,,unsure,no_sign,picture,jpg,0.001555
+uploads/2024/11/0350887e.pdf,accepted,2,,,text,pdf,0.000079
+scans/2022-02-08/batch_27/SCN_9561.pdf,review,,not_on_list,,text,pdf,0.000044
+applications/APP00042/f5274e02.jpg,review,,unsure,below_cutoff,picture,jpg,0.003679
+scans/2019-12-16/batch_43/SCN_3925.pdf,accepted,7,,,text,pdf,0.000062
+scans/2024-12-26/batch_43/SCN_1397.pdf,review,,unsure,no_sign,picture,pdf,0.004444
+scans/2022-10-29/batch_34/SCN_6717.pdf,review,,damaged,,cannot_open,pdf,0.000066
+applications/APP00033/WhatsApp Image 2021-07-25 at 13.49.59.jpeg,accepted,5,,,text,pdf,0.000059
+uploads/2021/10/document (1).eml,review,,several_parts,,text,eml,0.000089
+applications/APP00010/6e80fec2.pdf,accepted,11,,,text,pdf,0.000049
+scans/2025-03-29/batch_36/SCN_5090.tif,review,,unsure,no_sign,picture,tiff,0.003757
+applications/APP00010/98aac79d.pdf,review,,unsure,no_sign,picture,pdf,0.004259
+scans/2025-03-13/batch_44/SCN_2757.jpg,review,,unsure,no_sign,picture,jpg,0.003366
+applications/APP00014/0f749aa8.jpg,accepted,8,,,picture,jpg,0.004961
+applications/APP00054/9ff561db.pdf,accepted,8,,,picture,pdf,0.007604
+applications/APP00027/WhatsApp Image 2025-06-04 at 17.33.57.jpeg,review,,unsure,no_sign,picture,jpg,0.005559
+uploads/2022/08/document (4).pdf,accepted,2,,,text,pdf,0.000072
+uploads/2024/07/doc_07469.pdf,review,,unsure,critical_hint,picture,pdf,0.006210
+scans/2025-10-02/batch_10/SCN_2765.pdf,accepted,8,,,picture,pdf,0.009036
+applications/APP00014/doc_09893.pdf,review,,unsure,below_cutoff,picture,pdf,0.004775
+applications/APP00024/scan5356.pdf,accepted,8,,,text,pdf,0.000084
+scans/2025-03-29/batch_36/SCN_3460.jpg,review,,unsure,below_cutoff,picture,jpg,0.003167
+applications/APP00041/voter_id.pdf,accepted,14,,,text,pdf,0.000046
+scans/2025-03-29/batch_36/SCN_9417.jpg,review,,unsure,below_cutoff,picture,jpg,0.003462
+applications/APP00016/scan5798.pdf,accepted,7,,,text,pdf,0.000054
+scans/2024-12-26/batch_43/SCN_7416.pdf,review,,unsure,no_sign,picture,pdf,0.004266
+applications/APP00022/623c5b5b.jpg,review,,unsure,below_cutoff,picture,jpg,0.003528
+scans/2019-11-30/batch_54/SCN_8713.pdf,review,,unsure,no_sign,text,pdf,0.000049
+applications/APP00041/IMG_4749.jpg,review,,unsure,no_sign,picture,jpg,0.001534
+applications/APP00021/7ef2ac86.zip,review,,unsupported,,cannot_open,zip,0.000033
+scans/2025-03-29/batch_36/SCN_0862.pdf,review,,unsure,below_cutoff,text,pdf,0.000056
+applications/APP00007/partnership_deed_7064.pdf,accepted,14,,,picture,pdf,0.006047
+applications/APP00034/document (2).pdf,accepted,5,,,picture,pdf,0.005759
+applications/APP00008/6e0cb94c.pdf,accepted,13,,,text,pdf,0.000103
+applications/APP00060/document (3).pdf,accepted,8,,,text,pdf,0.000094
+scans/2025-10-02/batch_10/SCN_4120.jpg,review,,unsure,no_sign,picture,jpg,0.001162
+scans/2025-09-09/batch_03/SCN_6355.eml,review,,unsure,below_cutoff,text,eml,0.000056
+applications/APP00010/85239335.pdf,accepted,2,,,text,pdf,0.000104
+uploads/2025/05/IMG_3226.jpg,review,,unsure,below_cutoff,picture,jpg,0.004138
+uploads/2022/08/80ff7e3b.pdf,review,,unsure,no_sign,picture,pdf,0.001822
+uploads/2022/08/BR_aug22.pdf,accepted,2,,,picture,pdf,0.006089
+applications/APP00034/image987.png,review,,unsure,no_sign,picture,png,0.004720
+applications/APP00018/doc_08637.pdf,review,,unsure,no_sign,picture,pdf,0.004587
+scans/2025-03-29/batch_36/SCN_7222.jpg,review,,unsure,no_sign,picture,jpg,0.003561
+applications/APP00010/4da01171.jpg,review,,id_document,aadhaar,picture,jpg,0.003765
+scans/2019-12-16/batch_43/SCN_1513.jpg,accepted,10,,,picture,jpg,0.005686
+scans/2025-03-13/batch_44/SCN_6385.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00013/image614.png,accepted,3,,,picture,png,0.004320
+applications/APP00037/doc_07709.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00010/doc_09519.pdf,review,,locked,,cannot_open,pdf,0.000116
+scans/2019-11-30/batch_54/SCN_7778.jpg,accepted,8,,,picture,jpg,0.005122
+scans/2020-03-21/batch_15/SCN_1865.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00013/document (1).pdf,review,,unsure,below_cutoff,text,pdf,0.000056
+applications/APP00007/af508aec.pdf,accepted,4,,,text,pdf,0.000062
+applications/APP00034/039178be.jpg,accepted,8,,,picture,jpg,0.007373
+scans/2022-11-03/batch_32/SCN_7022.jpg,review,,unsure,critical_hint,picture,jpg,0.004718
+applications/APP00008/scan6856.pdf,review,,damaged,,cannot_open,pdf,0.000063
+scans/2025-10-02/batch_10/SCN_3137.pdf,accepted,15,,,picture,pdf,0.005818
+applications/APP00053/document (2).pdf,review,,unsure,below_cutoff,picture,pdf,0.005120
+applications/APP00013/scan8312.pdf,accepted,1,,,text,pdf,0.000087
+scans/2024-12-26/batch_43/SCN_4545.pdf,review,,id_document,passport,picture,pdf,0.004857
+applications/APP00010/document (2).pdf,review,,unsure,critical_hint,picture,pdf,0.006412
+applications/APP00008/3fa7d91c.pdf,accepted,1,,,text,pdf,0.000086
+uploads/2024/05/09a99b28.zip,review,,unsupported,,cannot_open,zip,0.000033
+applications/APP00060/b161258b.jpg,review,,id_document,passport,picture,jpg,0.003821
+applications/APP00022/doc_02864.pdf,accepted,8,,,text,pdf,0.000087
+applications/APP00044/WhatsApp Image 2024-08-25 at 09.02.50.jpeg,accepted,10,,,picture,jpg,0.005584
+applications/APP00001/scan5559.pdf,set_aside,,empty,,,,0.000000
+applications/APP00007/d72c3875.pdf,set_aside,,empty,,,,0.000000
+applications/APP00024/doc_01272.pdf,set_aside,,empty,,,,0.000000
+applications/APP00038/scan7054.pdf,set_aside,,empty,,,,0.000000
+applications/APP00039/c144b17f.pdf,set_aside,,empty,,,,0.000000
+applications/APP00039/doc_05912.pdf,set_aside,,empty,,,,0.000000
+applications/APP00041/document (1).pdf,set_aside,,empty,,,,0.000000
+applications/APP00042/c3cba47d.pdf,set_aside,,empty,,,,0.000000
+applications/APP00044/scan5627.pdf,set_aside,,empty,,,,0.000000
+applications/APP00049/scan6866.pdf,set_aside,,empty,,,,0.000000
+applications/APP00051/doc_08665.pdf,set_aside,,empty,,,,0.000000
+applications/APP00053/33b2ad9d.pdf,set_aside,,empty,,,,0.000000
+scans/2025-03-29/batch_36/SCN_8473.pdf,set_aside,,empty,,,,0.000000
+uploads/2023/07/doc_00887.pdf,set_aside,,empty,,,,0.000000
+uploads/2024/07/document (1).pdf,set_aside,,empty,,,,0.000000
+applications/APP00007/WhatsApp Image 2019-11-18 at 13.58.10.jpeg,review,,id_document,aadhaar,picture,jpg,0.000000
+applications/APP00007/fd20e9db.jpg,review,,id_document,aadhaar,picture,jpg,0.000000
+applications/APP00010/IMG_2488.jpg,review,,id_document,aadhaar,picture,jpg,0.000000
+applications/APP00021/scan4130.pdf,review,,unsure,critical_hint,text,pdf,0.000000
+applications/APP00024/WhatsApp Image 2019-05-15 at 02.27.42.jpeg,review,,unsure,no_sign,picture,jpg,0.000000
+applications/APP00028/IMG_6657.jpg,review,,id_document,aadhaar,picture,jpg,0.000000
+applications/APP00033/9124d363.jpg,review,,id_document,aadhaar,picture,jpg,0.000000
+applications/APP00038/doc_04367.pdf,copied,11,,,text,pdf,0.000000
+applications/APP00040/aa87663e.jpg,review,,id_document,aadhaar,picture,jpg,0.000000
+applications/APP00040/document (4).pdf,review,,unsure,below_cutoff,text,pdf,0.000000
+applications/APP00042/6aa4e254.pdf,review,,unsure,no_sign,picture,pdf,0.000000
+applications/APP00044/doc_08186.pdf,review,,unsure,no_sign,picture,pdf,0.000000
+applications/APP00044/document (6).pdf,review,,unsure,no_sign,picture,pdf,0.000000
+applications/APP00049/305afb3b.pdf,copied,7,,,picture,pdf,0.000000
+applications/APP00051/scan2264.pdf,review,,unsure,below_cutoff,text,pdf,0.000000
+applications/APP00053/3fd74c62.pdf,review,,unsure,no_sign,picture,pdf,0.000000
+applications/APP00053/48eda8b4.pdf,copied,7,,,text,pdf,0.000000
+applications/APP00053/90c136d1.jpg,review,,unsure,no_sign,picture,jpg,0.000000
+applications/APP00053/ba735e09.jpg,review,,unsure,below_cutoff,picture,jpg,0.000000
+applications/APP00056/WhatsApp Image 2020-09-06 at 16.23.56.jpeg,review,,id_document,aadhaar,picture,jpg,0.000000
+applications/APP00056/doc_07876.pdf,review,,unsure,below_cutoff,picture,pdf,0.000000
+scans/2019-04-18/batch_51/SCN_7857.pdf,copied,15,,,text,pdf,0.000000
+scans/2019-11-30/batch_54/SCN_6567.pdf,copied,13,,,text,pdf,0.000000
+scans/2019-12-16/batch_43/SCN_5226.jpg,copied,11,,,picture,jpg,0.000000
+scans/2022-07-15/batch_46/SCN_2237.pdf,review,,unsure,disagree,picture,pdf,0.000000
+scans/2022-09-11/batch_59/SCN_5029.pdf,copied,7,,,picture,pdf,0.000000
+scans/2022-10-29/batch_34/SCN_4061.jpg,copied,1,,,picture,jpg,0.000000
+scans/2022-10-29/batch_34/SCN_7339.jpg,review,,id_document,aadhaar,picture,jpg,0.000000
+scans/2023-11-08/batch_37/SCN_6743.pdf,copied,13,,,text,pdf,0.000000
+scans/2023-11-08/batch_37/SCN_8086.pdf,copied,13,,,picture,pdf,0.000000
+scans/2025-09-09/batch_03/SCN_4849.jpg,review,,id_document,passport,picture,jpg,0.000000
+scans/2025-09-09/batch_03/SCN_5189.pdf,copied,15,,,picture,pdf,0.000000
+scans/2025-09-09/batch_03/SCN_5921.jpg,copied,5,,,picture,jpg,0.000000
+scans/2025-10-02/batch_10/SCN_0873.jpg,copied,11,,,picture,jpg,0.000000
+scans/2025-10-02/batch_10/SCN_1906.pdf,review,,unsure,below_cutoff,picture,pdf,0.000000
+scans/2025-10-02/batch_10/SCN_9021.jpg,copied,13,,,picture,jpg,0.000000
+uploads/2019/01/document (4).pdf,review,,id_document,driving_licence,text,pdf,0.000000
+uploads/2021/10/document (6).pdf,copied,15,,,picture,pdf,0.000000
+uploads/2024/05/document (9).pdf,review,,unsure,no_sign,text,pdf,0.000000
+uploads/2024/07/scan4544.pdf,review,,unsure,critical_hint,picture,pdf,0.000000
+uploads/2025/05/45fd9e72.jpg,review,,unsure,critical_hint,picture,jpg,0.000000
+uploads/2025/05/54f324d1.jpg,review,,id_document,passport,picture,jpg,0.000000

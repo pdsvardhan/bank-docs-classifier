@@ -1,0 +1,57 @@
+{
+  "fonts/Caveat.ttf": {
+    "url": "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf",
+    "bytes": 403648,
+    "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+  },
+  "fonts/NotoSansDevanagari-Bold.ttf": {
+    "url": "https://github.com/notofonts/notofonts.github.io/raw/main/fonts/NotoSansDevanagari/hinted/ttf/NotoSansDevanagari-Bold.ttf",
+    "bytes": 250176,
+    "sha256": "6a09c8d797cfc803d32cdc731e809424d74cbaff59f503de34ade421a08e5bc2"
+  },
+  "fonts/NotoSansDevanagari-Regular.ttf": {
+    "url": "https://github.com/notofonts/notofonts.github.io/raw/main/fonts/NotoSansDevanagari/hinted/ttf/NotoSansDevanagari-Regular.ttf",
+    "bytes": 243520,
+    "sha256": "4e3c66638958c3e2ab5d37f47a8deb89fffeb7be9985c665a519bbc7ba762313"
+  },
+  "fonts/NotoSansTamil-Bold.ttf": {
+    "url": "https://github.com/notofonts/notofonts.github.io/raw/main/fonts/NotoSansTamil/hinted/ttf/NotoSansTamil-Bold.ttf",
+    "bytes": 77176,
+    "sha256": "683682d585698b8b44da066d4903762d8aaa471bdffb919ac869753689ba3950"
+  },
+  "fonts/NotoSansTamil-Regular.ttf": {
+    "url": "https://github.com/notofonts/notofonts.github.io/raw/main/fonts/NotoSansTamil/hinted/ttf/NotoSansTamil-Regular.ttf",
+    "bytes": 73992,
+    "sha256": "3c0a186feb3c63c7f6d63e1511dcdc144e745ae09b98e217c83f3e317974f6f9"
+  },
+  "tessdata/best/hin.traineddata": {
+    "url": "https://github.com/tesseract-ocr/tessdata_best/raw/main/hin.traineddata",
+    "bytes": 11895564,
+    "sha256": "bd2e65a2184af08a167b0be2439e91fa5edbc4394399ca2f692b843ae26e78d6"
+  },
+  "tessdata/best/mar.traineddata": {
+    "url": "https://github.com/tesseract-ocr/tessdata_best/raw/main/mar.traineddata",
+    "bytes": 13437670,
+    "sha256": "799405456528ffd688bc8173ea9179c0646120436ac35099dccb175c4c70f652"
+  },
+  "tessdata/best/tam.traineddata": {
+    "url": "https://github.com/tesseract-ocr/tessdata_best/raw/main/tam.traineddata",
+    "bytes": 6023201,
+    "sha256": "4b9ce85987f629dd31eaf87443a1646452a43cdf91fcf05e017382ad595dcb9e"
+  },
+  "tessdata/fast/hin.traineddata": {
+    "url": "https://github.com/tesseract-ocr/tessdata_fast/raw/main/hin.traineddata",
+    "bytes": 1122751,
+    "sha256": "4c73ffc59d497c186b19d1e90f5d721d678ea6b2e277b719bee4e2af12271825"
+  },
+  "tessdata/fast/mar.traineddata": {
+    "url": "https://github.com/tesseract-ocr/tessdata_fast/raw/main/mar.traineddata",
+    "bytes": 2118233,
+    "sha256": "0ba3f2d116972e72fe9e176bc84c38e81dfb6670f4ed1f7f6c8e16a27da7cb61"
+  },
+  "tessdata/fast/tam.traineddata": {
+    "url": "https://github.com/tesseract-ocr/tessdata_fast/raw/main/tam.traineddata",
+    "bytes": 3237963,
+    "sha256": "d02fbec24be4b07e32e80d0ccfc3b6b67a3c5d61c9d0a7c8532677990912c6ec"
+  }
+}
